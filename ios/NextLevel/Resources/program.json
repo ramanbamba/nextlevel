@@ -1,0 +1,1669 @@
+{
+  "dynamicStretches": [
+    {
+      "id": "dyn-hip-circle",
+      "name": "Standing Hip Circles",
+      "phase": "dynamic",
+      "targetAreas": [
+        "hip-rotator",
+        "hip-flexor"
+      ],
+      "trainingDays": [
+        "push",
+        "pull",
+        "legs",
+        "cardio",
+        "rest"
+      ],
+      "duration": "10 circles each direction",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Stand next to a wall, one hand lightly touching it for balance. Lift the outside knee to hip height.",
+      "execution": "Draw the largest circle you can with your knee — forward, out, back, in. Like stirring a giant pot with your knee. Complete all reps in one direction, then reverse. Switch sides.",
+      "breathingCue": "Breathe naturally throughout — do not hold your breath during any part of the circle.",
+      "coachNote": "Your number-one hip lubricator. The hip joint is a ball-and-socket — it needs circular movement to distribute synovial fluid across the full joint surface. After months of rest this will feel stiff for the first 1–2 weeks. That stiffness is exactly why you're doing this.",
+      "progressionNote": "Wks 1–2: small controlled circles. Wks 3–4: increase the circle size deliberately. Wks 5–8: add a slight external rotation load at the top."
+    },
+    {
+      "id": "dyn-thoracic-rotation",
+      "name": "Seated Thoracic Rotation",
+      "phase": "dynamic",
+      "targetAreas": [
+        "thoracic"
+      ],
+      "trainingDays": [
+        "push",
+        "pull",
+        "legs",
+        "cardio",
+        "rest"
+      ],
+      "duration": "10 reps each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "seated",
+      "setup": "Sit on a bench or chair. Cross arms over your chest. Sit tall — lumbar spine neutral.",
+      "execution": "Rotate your upper body (thoracic spine) as far as comfortable to the right, hold 1 second at end range, return to centre, rotate left. The lower body stays completely still.",
+      "breathingCue": "Exhale as you rotate INTO the stretch. Inhale as you return to centre.",
+      "coachNote": "Your thoracic spine dictates shoulder health. A stiff thoracic spine forces the shoulder to compensate — and that's how impingements start. This is injury prevention for every pressing and pulling movement.",
+      "progressionNote": "Each week the natural stop point will move further. The improvement is measurable — notice it."
+    },
+    {
+      "id": "dyn-ankle-circles",
+      "name": "Ankle Circles (Seated)",
+      "phase": "dynamic",
+      "targetAreas": [
+        "ankle"
+      ],
+      "trainingDays": [
+        "legs",
+        "cardio",
+        "rest"
+      ],
+      "duration": "10 circles each direction",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "seated",
+      "setup": "Sit on a bench. Lift one foot slightly off the floor. Rest that ankle on the opposite knee if comfortable.",
+      "execution": "Draw the largest circle you can with your big toe. Slowly. Clockwise then counter-clockwise. Repeat on the other side.",
+      "breathingCue": "Breathe naturally.",
+      "coachNote": "Ankle mobility directly controls squat depth. Limited ankle dorsiflexion is the number-one reason people compensate with lumbar flexion at the bottom of a squat."
+    },
+    {
+      "id": "dyn-cat-cow-forearm",
+      "name": "Forearm Cat-Cow (Wrist-Safe)",
+      "phase": "dynamic",
+      "targetAreas": [
+        "thoracic",
+        "hip-flexor"
+      ],
+      "trainingDays": [
+        "push",
+        "pull",
+        "legs",
+        "rest"
+      ],
+      "duration": "10 slow reps",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "position": "forearm-floor",
+      "setup": "Kneel on the floor. Place FOREARMS on the floor, shoulder-width apart (NOT hands). Knees under hips.",
+      "execution": "CAT: Tuck pelvis under, round entire spine upward, drop head. COW: Arch back, drop belly toward floor, lift chest and head. Move slowly, deliberately.",
+      "breathingCue": "Inhale into COW (open). Exhale into CAT (rounded). The breath drives the movement.",
+      "coachNote": "Standard cat-cow loads the wrist in extension — exactly what we're avoiding. The forearm variation gets 90% of the same spinal mobility benefit with zero wrist stress.",
+      "constraintWarning": "Forearms on floor ONLY. Never perform this on extended hands — wrist constraint."
+    },
+    {
+      "id": "dyn-world-greatest-modified",
+      "name": "Lunge + Thoracic Rotation (World's Greatest — Modified)",
+      "phase": "dynamic",
+      "targetAreas": [
+        "hip-flexor",
+        "hip-rotator",
+        "thoracic",
+        "adductor"
+      ],
+      "trainingDays": [
+        "legs",
+        "cardio",
+        "rest"
+      ],
+      "duration": "5 reps each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Step into a deep forward lunge — right foot forward, left knee on the ground behind you. Place your RIGHT ELBOW on the floor inside your right foot. Left hand on hip.",
+      "execution": "From that position: rotate your right arm up toward the ceiling, following your hand with your eyes. Let the thoracic spine open fully. Return the hand to the floor. Keep the front knee tracking over the toe.",
+      "breathingCue": "Inhale as you open and rotate up. Exhale as you return.",
+      "coachNote": "Modified for you — the classic version involves a push-up position that loads the wrist. This gets the hip flexor, adductor, and thoracic rotation in one movement without touching your wrists.",
+      "constraintWarning": "The elbow (not hand) is the support point on the floor. Do not shift to a flat hand under load.",
+      "progressionNote": "Wks 1–2: elbow on floor. Wks 3–4: try finger-tips. Wks 5–8: hand on floor if wrist allows."
+    },
+    {
+      "id": "dyn-arm-circle",
+      "name": "Arm Circles",
+      "phase": "dynamic",
+      "targetAreas": [
+        "shoulder"
+      ],
+      "trainingDays": [
+        "push"
+      ],
+      "duration": "15 reps each direction",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Stand tall. Extend one arm out to the side.",
+      "execution": "Make progressively larger circles — start small and build to full range over the first 5 reps. Complete all forward, then reverse. Switch arms.",
+      "breathingCue": "Breathe naturally. The rhythm of the movement sets the breath.",
+      "coachNote": "Simple but critical before pressing. The shoulder needs movement to warm up the rotator cuff and synovial tissue before you ask it to move load. Never skip this before Push Day."
+    },
+    {
+      "id": "dyn-band-pullapart",
+      "name": "Band Pull-Apart (or Towel Pull-Apart)",
+      "phase": "dynamic",
+      "targetAreas": [
+        "shoulder",
+        "chest",
+        "thoracic"
+      ],
+      "trainingDays": [
+        "push"
+      ],
+      "duration": "15 reps",
+      "sets": 2,
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "position": "standing",
+      "setup": "Hold a light resistance band (or rolled-up towel) in both hands, shoulder-width apart, arms extended in front at chest height.",
+      "execution": "Pull the band apart by driving both hands outward and back — the band touches your chest at the end. Squeeze rear delts and retract shoulder blades fully. Return under control.",
+      "breathingCue": "Exhale as you pull apart. Inhale as you return.",
+      "coachNote": "Shoulder health in two reps. Activates the posterior chain of the shoulder — the muscles that get chronically underused in people who sit at desks.",
+      "progressionNote": "Wks 1–2: towel or very light band. Wks 3+: light resistance band, 2×15."
+    },
+    {
+      "id": "dyn-wrist-mobility-gentle",
+      "name": "Gentle Wrist Mobility (Ganglion-Safe)",
+      "phase": "dynamic",
+      "targetAreas": [
+        "wrist-gentle"
+      ],
+      "trainingDays": [
+        "push",
+        "pull"
+      ],
+      "duration": "10 circles each direction",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "position": "standing",
+      "setup": "Hold arms in front of you, elbows at 90°. Interlace fingers gently.",
+      "execution": "Make slow circles with both wrists together — completely pain-free. The goal is lubrication and blood flow, not a stretch. If any discomfort above 1/10, reduce the circle size immediately.",
+      "breathingCue": "Slow, calm breathing throughout.",
+      "coachNote": "The wrist injury is filled with synovial fluid. Very gentle movement keeps the surrounding tissue mobile without aggravating the wrist injury. Keep it small and painless.",
+      "constraintWarning": "ZERO pain tolerance here. Any motion above 1/10 discomfort — stop immediately."
+    },
+    {
+      "id": "dyn-shoulder-pendulum",
+      "name": "Doorway Shoulder Swing (Pendulum)",
+      "phase": "dynamic",
+      "targetAreas": [
+        "chest",
+        "shoulder"
+      ],
+      "trainingDays": [
+        "push"
+      ],
+      "duration": "15 swings each direction",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Stand in an open space. Let one arm hang relaxed at your side.",
+      "execution": "Swing the arm forward (up to shoulder height) and backward (behind the body) in a pendulum motion. No muscular effort — let gravity and momentum do the work. After 15 forward-back swings, do 10 side-to-side swings across the body.",
+      "breathingCue": "Match your breath rhythm to the swing — exhale on the back swing.",
+      "coachNote": "Pendulum swings are used in clinical shoulder rehab. The distraction force gently opens the glenohumeral joint space and allows synovial fluid to coat the surfaces. Low risk, high reward."
+    },
+    {
+      "id": "dyn-scap-retraction",
+      "name": "Scapular Retraction and Depression Drill",
+      "phase": "dynamic",
+      "targetAreas": [
+        "lat",
+        "shoulder"
+      ],
+      "trainingDays": [
+        "pull"
+      ],
+      "duration": "15 slow reps",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "position": "standing",
+      "setup": "Stand tall, arms at sides. Think of your shoulder blades as two hands you can independently control.",
+      "execution": "Squeeze both shoulder blades together (retraction) — hold 2 seconds. Pull them DOWN toward your back pockets (depression) — hold 2 seconds. Release fully.",
+      "breathingCue": "Inhale to prepare. Exhale during the squeeze. Inhale to release.",
+      "coachNote": "This is the movement that every lat pulldown and row depends on. If your scapulae don't move correctly, the lat can't engage and the traps take over."
+    },
+    {
+      "id": "dyn-chest-opener-clasped",
+      "name": "Clasped Hands Chest Opener",
+      "phase": "dynamic",
+      "targetAreas": [
+        "chest",
+        "shoulder",
+        "thoracic"
+      ],
+      "trainingDays": [
+        "pull"
+      ],
+      "duration": "10 reps",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "position": "standing",
+      "setup": "Stand tall. Clasp your hands behind your lower back — interlace fingers.",
+      "execution": "Gently straighten the elbows, squeeze shoulder blades together, and lift the chest up and forward. Hold 3 seconds. Release.",
+      "breathingCue": "Inhale as you open and lift. Hold briefly at peak. Exhale as you release.",
+      "coachNote": "Years of desk work shortens the chest chronically. This directly improves the starting position of every row you'll do."
+    },
+    {
+      "id": "dyn-lateral-lunge",
+      "name": "Lateral Lunge (Bodyweight)",
+      "phase": "dynamic",
+      "targetAreas": [
+        "adductor",
+        "hip-rotator",
+        "quad"
+      ],
+      "trainingDays": [
+        "legs"
+      ],
+      "duration": "8 reps each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Stand with feet together. Hands clasped at chest for counterbalance.",
+      "execution": "Step wide to the right with the right foot. Sit hips back and down over the right foot — knee tracks over toes, left leg stays straight. Push the inner left thigh away. Drive through the right foot to return. Alternate sides.",
+      "breathingCue": "Exhale as you step out and descend. Inhale as you push back to standing.",
+      "coachNote": "Legs training is predominantly sagittal plane. The lateral lunge opens the frontal plane — adductors, hip rotators, and medial knee structures that rarely get dynamic movement.",
+      "constraintWarning": "If you feel any pull at the back of the LEFT knee (fibular head area), shorten the step length. Stretch sensation should be in the INNER THIGH, not the back of the knee."
+    },
+    {
+      "id": "dyn-quad-walk",
+      "name": "Walking Quad Pull",
+      "phase": "dynamic",
+      "targetAreas": [
+        "quad",
+        "hip-flexor"
+      ],
+      "trainingDays": [
+        "legs",
+        "cardio"
+      ],
+      "duration": "10 reps each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Stand in an open space — 5 meters of clear floor.",
+      "execution": "Step forward with the left foot. Pull the right foot up behind you toward your glute — hold 1 second while balanced. Step forward. Pull the left foot up. Continue walking forward.",
+      "breathingCue": "Exhale as you pull the heel up. Inhale as you step forward.",
+      "coachNote": "Simultaneously opens hip flexors and quads. The balance challenge recruits stabilising muscles of the planted ankle and knee — excellent pre-activation before leg work."
+    },
+    {
+      "id": "dyn-glute-bridge-march",
+      "name": "Glute Bridge with Leg March",
+      "phase": "dynamic",
+      "targetAreas": [
+        "glute",
+        "hip-flexor"
+      ],
+      "trainingDays": [
+        "legs"
+      ],
+      "duration": "10 slow reps",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "position": "supine",
+      "setup": "Lie on your back. Knees bent, feet flat on floor hip-width apart. Arms at sides, palms down.",
+      "execution": "Drive through both heels to lift hips into a bridge. At the top — slowly lift the right knee to chest (march). Lower. Lift the left knee. Lower. Drop hips. That's one rep.",
+      "breathingCue": "Inhale at the bottom. Exhale as you drive up. Hold lightly at the top during the march.",
+      "coachNote": "Activates glutes before squats, challenges hip flexors dynamically, and tests single-leg stability. The single-leg load creates a mild hamstring isometric — SAFE because the force is compressive, not tensile."
+    },
+    {
+      "id": "dyn-hip-flexor-pulse",
+      "name": "Kneeling Hip Flexor Pulse",
+      "phase": "dynamic",
+      "targetAreas": [
+        "hip-flexor"
+      ],
+      "trainingDays": [
+        "legs",
+        "cardio",
+        "rest"
+      ],
+      "duration": "15 pulses each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Half-kneeling: right foot forward, left knee on floor. Hands on right knee or hips.",
+      "execution": "Shift weight forward into the front foot — feel the stretch in the front of the left hip. From end range, do small controlled pulses — 2cm forward and back — 15 times. Keep spine tall throughout.",
+      "breathingCue": "Breathe normally through the pulses. On the last pulse, hold 5 seconds, then exhale and drive back.",
+      "coachNote": "After months of rest, hip flexors are shortened and neurologically inhibited. Pulsing is superior to a static hold because it trains the tissue through the range, not just at the end."
+    },
+    {
+      "id": "dyn-eccentric-calf",
+      "name": "Eccentric Calf Raise (Pre-Treadmill)",
+      "phase": "dynamic",
+      "targetAreas": [
+        "calf",
+        "ankle"
+      ],
+      "trainingDays": [
+        "cardio"
+      ],
+      "duration": "10 slow reps each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Stand on a step or raised platform, one hand on a wall for balance. One foot on the edge, heel hanging off.",
+      "execution": "Rise up onto the ball of the foot (2 seconds). SLOWLY lower the heel below the step (4 seconds). Pause 1 second in the full stretch. Do not bounce.",
+      "breathingCue": "Inhale on the rise. Exhale on the slow descent.",
+      "coachNote": "Primes the calf-to-bone attachment eccentrically before sustained treadmill work. Reduces risk of mid-session Achilles tightness, common in people returning after a rest period."
+    },
+    {
+      "id": "dyn-hip-hinge-practice",
+      "name": "Hip Hinge Practice (No Weight)",
+      "phase": "dynamic",
+      "targetAreas": [
+        "glute",
+        "hip-flexor"
+      ],
+      "trainingDays": [
+        "legs",
+        "cardio"
+      ],
+      "duration": "10 reps",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "position": "standing",
+      "setup": "Stand with feet hip-width. Hands on hips or arms crossed at chest. Soft bend in the knees.",
+      "execution": "Push hips BACKWARD (like trying to push your hips into the wall behind you). Torso naturally leans forward — keep the back flat. Drive hips forward to stand tall.",
+      "breathingCue": "Inhale as you hinge back. Exhale as you drive through to standing.",
+      "coachNote": "Most lower back issues come from people who can't distinguish a hip hinge from a back bend. This drills the motor pattern clean before loading it."
+    }
+  ],
+  "staticStretches": [
+    {
+      "id": "stat-pigeon-supine",
+      "name": "Supine Pigeon (Figure-4)",
+      "phase": "static",
+      "targetAreas": [
+        "glute",
+        "piriformis",
+        "hip-rotator"
+      ],
+      "trainingDays": [
+        "push",
+        "pull",
+        "legs",
+        "cardio",
+        "rest"
+      ],
+      "duration": "45–60 sec each side",
+      "sets": 2,
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "supine",
+      "setup": "Lie on your back. Both knees bent, feet flat. Cross the right ankle over the left knee — right foot hangs off the side of the left thigh.",
+      "execution": "Flex the right foot (toes toward shin). Gently pull the left thigh toward your chest using your hands behind the left thigh. Feel a deep stretch in the right glute and side of the right hip. Hold still. Breathe. Switch sides.",
+      "breathingCue": "With each exhale, allow the body to relax deeper into the stretch. Do not push — let the weight of the legs do the work.",
+      "coachNote": "One of the most important stretches in this program. The piriformis and deep hip rotators are almost always chronically tight in people who sit a lot, and they contribute to both lower back pain and knee tracking issues in the squat.",
+      "progressionNote": "Wks 1–2: hold 30 sec. Wks 3–4: hold 45 sec. Wks 5–8: hold 60 sec, 2 sets each side."
+    },
+    {
+      "id": "stat-hip-flexor-kneeling",
+      "name": "Kneeling Hip Flexor Stretch (Half-Kneeling)",
+      "phase": "static",
+      "targetAreas": [
+        "hip-flexor"
+      ],
+      "trainingDays": [
+        "push",
+        "pull",
+        "legs",
+        "cardio",
+        "rest"
+      ],
+      "duration": "45 sec each side",
+      "sets": 2,
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Half-kneeling — right foot forward, left knee on floor (padded mat). Hands on right knee. Spine tall.",
+      "execution": "Shift weight forward into the front foot until you feel a strong stretch in the front of the left hip flexor. At end range — gently tuck the left glute under (posterior pelvic tilt). Hold. Do not lean the upper body forward.",
+      "breathingCue": "Exhale deeply into the stretch — imagine breathing into the front of the hip. Each exhale, allow the hips to sink slightly further forward.",
+      "coachNote": "The hip flexor is the single most chronically shortened muscle in people with desk-based lifestyles. A shortened hip flexor literally turns off your glutes neurologically. This is how you get your glutes working again.",
+      "progressionNote": "Wks 1–2: hands on front knee. Wks 3–4: hands on hips. Wks 5–8: add slight thoracic rotation away from the back leg at end range."
+    },
+    {
+      "id": "stat-child-forearm",
+      "name": "Child's Pose (Forearm Variation — Wrist-Safe)",
+      "phase": "static",
+      "targetAreas": [
+        "lat",
+        "thoracic",
+        "hip-flexor"
+      ],
+      "trainingDays": [
+        "push",
+        "pull",
+        "legs",
+        "rest"
+      ],
+      "duration": "60 sec",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "position": "forearm-floor",
+      "setup": "Kneel on the floor. Sit hips toward heels (as far as comfortable). Walk your FOREARMS out in front — NOT the hands. Forehead to the floor or hovering.",
+      "execution": "Let the chest drop toward the floor. Feel the stretch across the lats, the thoracic spine, and into the hips. Stay completely still. Just breathe.",
+      "breathingCue": "Full diaphragmatic breath — try to breathe INTO the back. Each exhale, the body relaxes a little heavier toward the floor.",
+      "coachNote": "Standard child's pose loads the wrists in extension. The forearm variation is therapeutically identical — and often better, because forearms sliding out allows more thoracic extension.",
+      "constraintWarning": "Forearms only. Do not let the hands bear weight. Keep the wrists fully relaxed."
+    },
+    {
+      "id": "stat-thoracic-extension-bench",
+      "name": "Thoracic Extension Over Bench",
+      "phase": "static",
+      "targetAreas": [
+        "thoracic",
+        "chest"
+      ],
+      "trainingDays": [
+        "push",
+        "pull",
+        "legs",
+        "rest"
+      ],
+      "duration": "30–45 sec",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "position": "supine",
+      "setup": "Sit on the floor in front of a flat bench. Scoot forward until the lower edge of the shoulder blades rests against the bench edge. Support your head with both hands interlaced behind it.",
+      "execution": "Slowly allow the upper back to drape over the bench edge, opening the thoracic spine into extension. Only the mid-upper back bends — not the lower back.",
+      "breathingCue": "Exhale fully. As you inhale deeply, feel the ribcage expand and the thoracic spine open further. One of the only stretches where a deep inhale directly deepens the stretch.",
+      "coachNote": "You just spent 45–60 minutes loading your body in a forward direction. This stretch is the direct antidote — extension over a focal point. Gravity does all the work.",
+      "progressionNote": "Week 1: use a rolled yoga mat instead of bench edge. Week 2+: flat bench edge."
+    },
+    {
+      "id": "stat-chest-wall",
+      "name": "Wall Chest Stretch (Forearm-Supported)",
+      "phase": "static",
+      "targetAreas": [
+        "chest",
+        "shoulder"
+      ],
+      "trainingDays": [
+        "push"
+      ],
+      "duration": "30–45 sec each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Stand side-on to a wall. Place the right forearm vertically against the wall — elbow at shoulder height, forearm pointing upward.",
+      "execution": "Gently rotate your body AWAY from the wall — turning the chest to the left. Feel the right pectoralis and anterior shoulder open. Keep the shoulder packed DOWN. Switch sides.",
+      "breathingCue": "Exhale and rotate a little further. Inhale and hold. Exhale and relax deeper.",
+      "coachNote": "After pressing — which shortens and compresses the pec — this stretch is mandatory. Skipping it leads to progressively rounded shoulder posture that eventually creates impingement."
+    },
+    {
+      "id": "stat-tricep-overhead",
+      "name": "Overhead Tricep Stretch",
+      "phase": "static",
+      "targetAreas": [
+        "shoulder"
+      ],
+      "trainingDays": [
+        "push"
+      ],
+      "duration": "30 sec each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Raise the right arm overhead. Bend the elbow — let the right hand fall toward the back of the neck. Use the left hand to gently hold the right elbow and pull it slightly toward the left.",
+      "execution": "Feel the stretch along the back of the right arm (tricep) and the right side of the ribcage. Hold still. No bouncing.",
+      "breathingCue": "Breathe slowly into the right side of the ribcage to maximise the lateral stretch.",
+      "coachNote": "The long head of the tricep crosses the shoulder joint. After heavy pressing and pushdowns, this often builds up tension that feeds into shoulder tightness."
+    },
+    {
+      "id": "stat-cross-body-shoulder",
+      "name": "Cross-Body Shoulder Stretch",
+      "phase": "static",
+      "targetAreas": [
+        "shoulder"
+      ],
+      "trainingDays": [
+        "push",
+        "pull"
+      ],
+      "duration": "30 sec each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Draw the right arm across the body at shoulder height. Use the LEFT FOREARM (not the hand) to press the right arm gently into the chest.",
+      "execution": "Feel the posterior deltoid and rear rotator cuff stretch. Keep the right shoulder DOWN — do not shrug. Hold.",
+      "breathingCue": "Exhale into the stretch. Let the shoulder relax away from the ear on each exhale.",
+      "coachNote": "The posterior capsule tightens with consistent pressing. If it gets chronically tight, it alters shoulder mechanics — the humeral head migrates forward in the socket. This 30-second stretch is maintenance for shoulder longevity."
+    },
+    {
+      "id": "stat-lat-stretch-seated",
+      "name": "Seated Lateral Flexion Lat Stretch",
+      "phase": "static",
+      "targetAreas": [
+        "lat"
+      ],
+      "trainingDays": [
+        "pull"
+      ],
+      "duration": "30–45 sec each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "seated",
+      "setup": "Sit cross-legged or on a bench. Raise the right arm overhead. Grab the right wrist gently with the left hand (or just reach, no grip needed).",
+      "execution": "Lean the entire torso to the left, creating a long C-curve from the right hip to the right fingertips. Keep both hips grounded — do not let the right hip rise. Hold.",
+      "breathingCue": "Breathe INTO the right ribcage. Feel the stretch deepen with every inhale as the ribs expand upward and outward.",
+      "coachNote": "The lat connects your arm to your lower back. Stretching it in lateral flexion hits the full length — including the lower fibers that insert into the lumbar fascia."
+    },
+    {
+      "id": "stat-bicep-wall",
+      "name": "Bicep Wall Stretch",
+      "phase": "static",
+      "targetAreas": [
+        "shoulder"
+      ],
+      "trainingDays": [
+        "pull"
+      ],
+      "duration": "30 sec each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Stand side-on to a wall. Extend the right arm behind you and place the PALM flat on the wall at hip height. Elbow straight.",
+      "execution": "Gently rotate your body AWAY from the wall — turning the chest forward and to the left. Feel the right bicep, anterior shoulder, and chest stretch. Hold.",
+      "breathingCue": "Exhale and rotate a little further away from the wall.",
+      "coachNote": "After heavy rows and pulls, the biceps are shortened. This targets the long head of the bicep from the shoulder end — the part most people never stretch.",
+      "constraintWarning": "Only do this if the wrist is comfortable flat on the wall. If the wrist injury produces any sensation above 1/10 — use the forearm-on-wall version instead."
+    },
+    {
+      "id": "stat-neck-lateral-flexion",
+      "name": "Neck Lateral Flexion",
+      "phase": "static",
+      "targetAreas": [
+        "neck"
+      ],
+      "trainingDays": [
+        "pull",
+        "push"
+      ],
+      "duration": "30 sec each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "seated",
+      "setup": "Sit tall. Let the right ear drop toward the right shoulder — do not lift the shoulder to meet the ear. Place the right hand gently on the left side of the head (no force — just the weight of the hand).",
+      "execution": "Feel the left upper trap and neck lengthen. Hold completely still. Do not rotate the head — pure lateral flexion only.",
+      "breathingCue": "Breathe slowly. With each exhale, the neck relaxes a millimetre further.",
+      "coachNote": "The upper trap chronically holds tension in people who train upper body. After every upper-body session, releasing it improves posture and reduces headache risk."
+    },
+    {
+      "id": "stat-quad-side-lying",
+      "name": "Side-Lying Quad Stretch",
+      "phase": "static",
+      "targetAreas": [
+        "quad",
+        "hip-flexor"
+      ],
+      "trainingDays": [
+        "legs",
+        "cardio"
+      ],
+      "duration": "45–60 sec each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "side-lying",
+      "setup": "Lie on your right side. Your right arm can cradle your head. Bend the left knee and grasp the left ankle with the left hand. If you can't reach, loop a towel around the ankle.",
+      "execution": "Gently draw the left heel toward the left glute. At the same time, gently push the left hip FORWARD. This adds the hip flexor component. Keep the knees together. Hold. Switch sides.",
+      "breathingCue": "Exhale into the front of the thigh. Feel the entire anterior chain — quad, hip flexor — release on each exhale.",
+      "coachNote": "The side-lying version is the most comfortable and constraint-friendly option. After squats and leg press — which shorten the quad under significant load — this is essential.",
+      "constraintWarning": "If using the right hand to support your head, ensure the wrist is not bent under pressure. A forearm support is fine."
+    },
+    {
+      "id": "stat-glute-90-90",
+      "name": "90/90 Hip Stretch",
+      "phase": "static",
+      "targetAreas": [
+        "glute",
+        "hip-rotator",
+        "piriformis",
+        "adductor"
+      ],
+      "trainingDays": [
+        "legs",
+        "rest"
+      ],
+      "duration": "45 sec each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "seated",
+      "setup": "Sit on the floor. Right leg in front at 90° (knee and hip both at right angles). Left leg behind, also at 90°. Sit as tall as possible.",
+      "execution": "Lean torso forward over the FRONT shin, hinging at the hip (not rounding the back). Feel the right glute and hip rotator. Hold. Sit upright. Then lean BACK over the back leg for hip flexor and quad. Switch sides.",
+      "breathingCue": "Exhale as you lean into the stretch. Breathe slowly into the belly throughout.",
+      "coachNote": "The most thorough hip stretch that exists. Hits both internal and external hip rotation, piriformis, glute med, hip flexor, and adductor. Start with the basic lean — explore more range each week.",
+      "progressionNote": "Wks 1–2: forearms/fists on floor for support. Wks 3–4: sit more upright. Wks 5–8: no hand support."
+    },
+    {
+      "id": "stat-calf-wall",
+      "name": "Calf and Soleus Wall Stretch",
+      "phase": "static",
+      "targetAreas": [
+        "calf",
+        "ankle"
+      ],
+      "trainingDays": [
+        "legs",
+        "cardio"
+      ],
+      "duration": "30 sec each position each side",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Face a wall. Place forearms flat on the wall (not hands). Step the right foot back 1–1.5 meters.",
+      "execution": "PART 1 (gastrocnemius): Keep the right knee STRAIGHT. Drive heel into the floor. Lean into wall. Hold 30 seconds. PART 2 (soleus): Bend the right knee slightly. Keep heel down. Feel the stretch move lower, closer to the Achilles. Hold 30 seconds. Switch sides.",
+      "breathingCue": "Breathe naturally. The soleus responds better to sustained gentle pressure than aggressive stretching.",
+      "coachNote": "Two separate muscles — stretch them separately. The gastrocnemius crosses both knee and ankle. The soleus only crosses the ankle and is the primary Achilles tendon driver."
+    },
+    {
+      "id": "stat-adductor-butterfly",
+      "name": "Seated Butterfly / Groin Stretch",
+      "phase": "static",
+      "targetAreas": [
+        "adductor"
+      ],
+      "trainingDays": [
+        "legs"
+      ],
+      "duration": "45–60 sec",
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "position": "seated",
+      "setup": "Sit on the floor. Bring the soles of both feet together, knees falling out to the sides. Hold your feet or ankles with both hands. Sit tall.",
+      "execution": "Gently press your elbows into your inner thighs (just the weight of the forearms — not aggressively). Let gravity take the knees toward the floor. Lean forward slightly from the hips for a deeper stretch.",
+      "breathingCue": "Each exhale — let the knees drop a little lower. Each inhale — maintain the tall spine.",
+      "coachNote": "After goblet squats and leg press, the adductors have been working hard as stabilisers. The butterfly opens them from a completely different angle than lateral lunges."
+    },
+    {
+      "id": "stat-doorway-lat-hang",
+      "name": "Doorway Lat Hang (Assisted)",
+      "phase": "static",
+      "targetAreas": [
+        "lat",
+        "thoracic"
+      ],
+      "trainingDays": [
+        "rest"
+      ],
+      "duration": "30 sec each side",
+      "sets": 2,
+      "wristSafe": true,
+      "hamstringSafe": true,
+      "bilateral": true,
+      "position": "standing",
+      "setup": "Stand in a doorway or next to a column. Grab the frame at shoulder height with ONE hand. Step feet slightly forward and away from the frame.",
+      "execution": "Let your bodyweight pull you away from the frame — feel the lat stretch along the same side. Bend at the hips slightly to increase the pull. The grip is a HOOK — wrist stays neutral, arm hangs.",
+      "breathingCue": "Breathe INTO the side being stretched. Imagine the ribcage expanding outward and upward away from the hips.",
+      "coachNote": "Rest day is the day to do the deeper, slower work you don't have time for after a session. This lat hang creates a traction effect on the thoracic spine — the kind of decompression that feels deeply satisfying after a week of training.",
+      "constraintWarning": "Hook grip only — fingers hooked around the frame, wrist neutral. Do not dorsiflex the wrist under load."
+    }
+  ],
+  "stretchSequences": {
+    "push": {
+      "pre": [
+        "dyn-wrist-mobility-gentle",
+        "dyn-arm-circle",
+        "dyn-thoracic-rotation",
+        "dyn-band-pullapart",
+        "dyn-shoulder-pendulum"
+      ],
+      "post": [
+        "stat-chest-wall",
+        "stat-tricep-overhead",
+        "stat-cross-body-shoulder",
+        "stat-thoracic-extension-bench",
+        "stat-neck-lateral-flexion"
+      ]
+    },
+    "pull": {
+      "pre": [
+        "dyn-scap-retraction",
+        "dyn-chest-opener-clasped",
+        "dyn-thoracic-rotation",
+        "dyn-hip-circle",
+        "dyn-cat-cow-forearm",
+        "dyn-wrist-mobility-gentle"
+      ],
+      "post": [
+        "stat-lat-stretch-seated",
+        "stat-child-forearm",
+        "stat-bicep-wall",
+        "stat-cross-body-shoulder",
+        "stat-neck-lateral-flexion"
+      ]
+    },
+    "legs": {
+      "pre": [
+        "dyn-hip-circle",
+        "dyn-ankle-circles",
+        "dyn-lateral-lunge",
+        "dyn-glute-bridge-march",
+        "dyn-hip-flexor-pulse",
+        "dyn-quad-walk",
+        "dyn-hip-hinge-practice"
+      ],
+      "post": [
+        "stat-pigeon-supine",
+        "stat-hip-flexor-kneeling",
+        "stat-quad-side-lying",
+        "stat-glute-90-90",
+        "stat-adductor-butterfly",
+        "stat-calf-wall"
+      ]
+    },
+    "cardio": {
+      "pre": [
+        "dyn-hip-circle",
+        "dyn-ankle-circles",
+        "dyn-quad-walk",
+        "dyn-hip-flexor-pulse",
+        "dyn-eccentric-calf"
+      ],
+      "post": [
+        "stat-calf-wall",
+        "stat-hip-flexor-kneeling",
+        "stat-quad-side-lying",
+        "stat-pigeon-supine"
+      ]
+    },
+    "rest": {
+      "pre": [],
+      "post": [
+        "dyn-hip-circle",
+        "dyn-cat-cow-forearm",
+        "dyn-thoracic-rotation",
+        "dyn-hip-flexor-pulse",
+        "stat-pigeon-supine",
+        "stat-hip-flexor-kneeling",
+        "stat-glute-90-90",
+        "stat-adductor-butterfly",
+        "stat-thoracic-extension-bench",
+        "stat-child-forearm",
+        "stat-doorway-lat-hang"
+      ]
+    }
+  },
+  "pushExercises": [
+    {
+      "id": "incline-db-press",
+      "name": "Incline Dumbbell Press",
+      "category": "push",
+      "equipment": "Dumbbells, incline bench (30–45°)",
+      "gripNote": "NEUTRAL GRIP — palms facing each other throughout",
+      "setup": "Set bench to 30–45°. Sit back, feet flat. Pick DBs with a hammer/neutral grip. Drive elbows back to unrack.",
+      "execution": "Lower DBs to mid-chest level — elbows at 45° to torso, not flared. Press straight up, squeezing pecs at top. Do not lock out elbows fully.",
+      "cues": [
+        "Chest up, shoulders back and DOWN",
+        "Think: push the bench away from you",
+        "Squeeze at the top for 1 second"
+      ],
+      "commonMistakes": [
+        "Flaring elbows to 90° — this strains the wrist",
+        "Letting shoulders roll forward at the top",
+        "Dropping the DBs too fast — own the negative"
+      ],
+      "ramanNote": "This is your primary pressing movement for the whole 8 weeks. The neutral grip completely bypasses the wrist injury stress point. Start lighter than you think — the angle is humbling.",
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "12",
+          "tempo": "3-1-1-0",
+          "notes": "Light. Find the groove."
+        },
+        {
+          "weeks": "3–4",
+          "sets": 4,
+          "reps": "10",
+          "tempo": "3-1-1-0",
+          "notes": "+2.5kg from Week 1 weight."
+        },
+        {
+          "weeks": "5–6",
+          "sets": 4,
+          "reps": "8",
+          "tempo": "3-0-1-0",
+          "notes": "Heavier. Rest 2.5 min between sets."
+        },
+        {
+          "weeks": "7–8",
+          "sets": 5,
+          "reps": "6–8",
+          "tempo": "2-0-1-1",
+          "notes": "Working weight. Leave 1 rep in tank."
+        }
+      ]
+    },
+    {
+      "id": "cable-fly",
+      "name": "Cable Crossover / Pec Deck",
+      "category": "push",
+      "equipment": "Cable machine (set high) or Pec Deck",
+      "gripNote": "Neutral handle on cables. Pec deck is fine as-is.",
+      "setup": "Cables: step forward, slight forward lean, slight bend in elbows. Pec deck: adjust seat so handles are at mid-chest.",
+      "execution": "Bring hands together in a wide arc — like hugging a barrel. At the centre, squeeze pecs for 2 seconds. Return slowly.",
+      "cues": [
+        "Lead with the elbows, not the hands",
+        "Feel the stretch at full extension — don't rush it",
+        "2-second peak contraction every rep"
+      ],
+      "commonMistakes": [
+        "Bending elbows too much — turns it into a press",
+        "Using momentum to swing the weight",
+        "Shrugging the shoulders up"
+      ],
+      "ramanNote": "Great isolation finisher. Do this AFTER compound pressing, never before.",
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "15",
+          "notes": "Light, feel the stretch."
+        },
+        {
+          "weeks": "3–4",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "weeks": "5–6",
+          "sets": 3,
+          "reps": "12",
+          "notes": "Add a drop set on final set."
+        },
+        {
+          "weeks": "7–8",
+          "sets": 4,
+          "reps": "12",
+          "notes": "Full stretch, full squeeze every rep."
+        }
+      ]
+    },
+    {
+      "id": "shoulder-press-db",
+      "name": "Seated Dumbbell Shoulder Press",
+      "category": "push",
+      "equipment": "Dumbbells, upright bench",
+      "gripNote": "Neutral or slight rotation allowed — avoid full pronation",
+      "setup": "Sit upright, back supported. DBs at shoulder height, elbows slightly in front of the body — not out to sides.",
+      "execution": "Press overhead. At top, bring DBs slightly inward (not clanking). Lower to ear level — no lower than that.",
+      "cues": [
+        "Keep ribcage down — don't arch into your lower back",
+        "Slight forward lean (10°) is fine",
+        "Squeeze traps and delts at top"
+      ],
+      "commonMistakes": [
+        "Going too wide — shoulder impingement risk",
+        "Locking elbows out completely at top",
+        "Using lower back to grind through sticking point"
+      ],
+      "ramanNote": "Overhead pressing is wrist-sensitive. If you feel ANY twinge, switch to the Arnold press pattern — it naturally finds your most comfortable wrist position through the range.",
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "weeks": "3–4",
+          "sets": 3,
+          "reps": "10",
+          "notes": "+2.5kg"
+        },
+        {
+          "weeks": "5–6",
+          "sets": 4,
+          "reps": "8"
+        },
+        {
+          "weeks": "7–8",
+          "sets": 4,
+          "reps": "8",
+          "notes": "Heavy. Full reset between reps if needed."
+        }
+      ]
+    },
+    {
+      "id": "lateral-raise",
+      "name": "Lateral Raise",
+      "category": "push",
+      "equipment": "Dumbbells or cables",
+      "setup": "Stand, slight bend in knees. DBs at sides, very slight bend in elbows.",
+      "execution": "Lead with the elbows — raise until arms are parallel to floor. Pinky higher than thumb at top. Lower slowly (3 seconds).",
+      "cues": [
+        "Think: pour water out of a jug at the top",
+        "Do NOT shrug",
+        "The negative (lowering) is where the gains are"
+      ],
+      "commonMistakes": [
+        "Going too heavy and using momentum",
+        "Raising above parallel — no added benefit",
+        "Elbows dropping — it becomes a front raise"
+      ],
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "15",
+          "notes": "Light. Strict form."
+        },
+        {
+          "weeks": "3–4",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "weeks": "5–6",
+          "sets": 3,
+          "reps": "12",
+          "notes": "Consider cable laterals for constant tension."
+        },
+        {
+          "weeks": "7–8",
+          "sets": 4,
+          "reps": "12",
+          "notes": "Triple drop set on last set."
+        }
+      ]
+    },
+    {
+      "id": "tricep-pushdown",
+      "name": "Tricep Pushdown (Rope or V-bar)",
+      "category": "push",
+      "equipment": "Cable machine, rope or V-bar attachment",
+      "gripNote": "Rope = natural neutral. V-bar = slightly pronated but low wrist stress.",
+      "setup": "Stand close to cable, elbows pinned to sides at roughly 90°. Hinge slightly forward at the hips.",
+      "execution": "Push down until arms fully extended. At the bottom — flare the rope handles outward for full tricep peak. Return to 90° only.",
+      "cues": [
+        "Elbows FIXED — they are the pivot point, not the weight hanger",
+        "Squeeze at the bottom for 1 second",
+        "Don't lean forward more to complete the rep"
+      ],
+      "commonMistakes": [
+        "Letting elbows drift forward on the way up",
+        "Going past 90° on the return — loads the shoulder",
+        "Wrist extension at the bottom (especially V-bar)"
+      ],
+      "ramanNote": "Rope pushdown is the safer option given your wrist. The neutral grip means zero stress on the wrist injury.",
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "15"
+        },
+        {
+          "weeks": "3–4",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "weeks": "5–6",
+          "sets": 3,
+          "reps": "10",
+          "notes": "Increase cable weight."
+        },
+        {
+          "weeks": "7–8",
+          "sets": 4,
+          "reps": "10",
+          "notes": "Superset with lateral raises in final week."
+        }
+      ]
+    }
+  ],
+  "pullExercises": [
+    {
+      "id": "lat-pulldown",
+      "name": "Lat Pulldown (Neutral/Wide grip)",
+      "category": "pull",
+      "equipment": "Cable machine, wide bar or neutral V-bar",
+      "gripNote": "STRAPS REQUIRED. Use V-bar for neutral grip option.",
+      "setup": "Sit, pad locked over thighs. Grip shoulder-width or neutral. Slight backward lean (15–20°).",
+      "execution": "Pull bar to upper chest — lead with elbows driving DOWN and BACK. Squeeze lats at bottom. Return slowly (3 sec).",
+      "cues": [
+        "Think: put your elbows in your back pockets",
+        "Chest stays up — don't curl forward",
+        "Full lat stretch at the top — let the shoulder blade rise"
+      ],
+      "commonMistakes": [
+        "Pulling behind the neck — cervical spine risk",
+        "Rounding the upper back to get the bar down",
+        "Using biceps more than lats — fix by thinking elbows, not hands"
+      ],
+      "ramanNote": "Straps are non-negotiable here. Your grip should be a hook — the strap does the holding so your wrist stays neutral.",
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "12",
+          "tempo": "3-1-1-0"
+        },
+        {
+          "weeks": "3–4",
+          "sets": 4,
+          "reps": "10",
+          "tempo": "3-1-1-0"
+        },
+        {
+          "weeks": "5–6",
+          "sets": 4,
+          "reps": "8",
+          "notes": "Increase weight. Still strict form."
+        },
+        {
+          "weeks": "7–8",
+          "sets": 4,
+          "reps": "8",
+          "notes": "Consider single-arm cable pulldown variation on 1 of the 4 sets."
+        }
+      ]
+    },
+    {
+      "id": "seated-cable-row",
+      "name": "Seated Cable Row",
+      "category": "pull",
+      "equipment": "Cable machine, neutral handle (parallel grip)",
+      "gripNote": "STRAPS REQUIRED. Neutral handle only.",
+      "setup": "Sit upright, knees slightly bent, feet on platform. Strap in. Slight forward lean at the hips to start.",
+      "execution": "Pull handle to lower sternum/upper abdomen. Elbows drive back past the body. Squeeze shoulder blades together at peak. Slow return.",
+      "cues": [
+        "Drive elbows — not hands — toward the wall behind you",
+        "Chest proud at peak contraction",
+        "Don't rock back to pull more weight"
+      ],
+      "commonMistakes": [
+        "Using lumbar extension to add momentum",
+        "Not retracting the scapula at all — it's a lat pull, not a bicep curl",
+        "Letting shoulders roll forward on the way out"
+      ],
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "weeks": "3–4",
+          "sets": 4,
+          "reps": "10"
+        },
+        {
+          "weeks": "5–6",
+          "sets": 4,
+          "reps": "8",
+          "notes": "Add 5kg to what felt heavy in Phase 1."
+        },
+        {
+          "weeks": "7–8",
+          "sets": 4,
+          "reps": "8",
+          "notes": "Pause 2 seconds at peak contraction every rep."
+        }
+      ]
+    },
+    {
+      "id": "single-arm-db-row",
+      "name": "Single-Arm Dumbbell Row",
+      "category": "pull",
+      "equipment": "Dumbbell, flat bench for support",
+      "gripNote": "Natural grip. STRAP the working hand if you go heavy.",
+      "setup": "Plant one knee and same-side hand on the bench. Opposite foot on the floor. Flat back, parallel to floor.",
+      "execution": "Row the DB to hip level — elbow drives up and back. At peak, rotate torso SLIGHTLY (10°) to squeeze the lat harder. Lower fully.",
+      "cues": [
+        "Think: starting a lawnmower — drive the elbow up",
+        "Keep the neck neutral — don't crane up",
+        "Full stretch at the bottom — let shoulder blade drop"
+      ],
+      "commonMistakes": [
+        "Rowing to the chest (turns into a rear delt exercise)",
+        "Twisting the whole torso (turns into a swing)",
+        "Rushing — this is a quality exercise, not a fast one"
+      ],
+      "ramanNote": "This is where you'll feel the most lat activation. The unilateral nature also helps identify and correct the left-right imbalances that months of rest may have created.",
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "12 each side"
+        },
+        {
+          "weeks": "3–4",
+          "sets": 3,
+          "reps": "10 each side"
+        },
+        {
+          "weeks": "5–6",
+          "sets": 4,
+          "reps": "8 each side"
+        },
+        {
+          "weeks": "7–8",
+          "sets": 4,
+          "reps": "8 each side",
+          "notes": "Increase load. Use strap."
+        }
+      ]
+    },
+    {
+      "id": "face-pull",
+      "name": "Face Pull",
+      "category": "pull",
+      "equipment": "Cable machine, rope attachment, set at eye level",
+      "setup": "Rope at face height. Slight squat stance. Pull rope toward your face, separating the handles at the end.",
+      "execution": "Pull to forehead/temples level. At peak: external rotate (hands end up 'framing your face', elbows high). Return slowly.",
+      "cues": [
+        "Elbows finish HIGH — above shoulder level",
+        "Think: 'double bicep pose' at the end of each rep",
+        "This is a REAR DELT and rotator cuff exercise — not a bicep exercise"
+      ],
+      "commonMistakes": [
+        "Pulling too low (to chin) — it becomes a row",
+        "Not externally rotating at the end",
+        "Going too heavy — this is a high-rep, controlled movement"
+      ],
+      "ramanNote": "Critical exercise for your long-term shoulder health. The external rotation component counteracts all the pressing you're doing. Never skip this.",
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "20",
+          "notes": "Very light. Focus on the rotation."
+        },
+        {
+          "weeks": "3–4",
+          "sets": 3,
+          "reps": "15"
+        },
+        {
+          "weeks": "5–6",
+          "sets": 3,
+          "reps": "15",
+          "notes": "Add slight weight."
+        },
+        {
+          "weeks": "7–8",
+          "sets": 3,
+          "reps": "15",
+          "notes": "Same weight, better control."
+        }
+      ]
+    },
+    {
+      "id": "bicep-curl",
+      "name": "Hammer / Alternating Bicep Curl",
+      "category": "pull",
+      "equipment": "Dumbbells",
+      "gripNote": "Hammer curl (neutral) is preferred — zero wrist stress. Standard curl is OK if wrist feels stable.",
+      "setup": "Stand tall. DBs at sides, neutral grip for hammer. Elbows pinned to sides.",
+      "execution": "Curl one arm at a time (alternating) or both together. Squeeze at the top. Lower fully (3 seconds).",
+      "cues": [
+        "Don't swing the torso to get the DB up",
+        "Full extension at the bottom — don't cheat the range",
+        "Supinate (rotate to palm-up) ONLY on standard curl, not hammer"
+      ],
+      "commonMistakes": [
+        "Partial reps at the bottom",
+        "Elbow drifting forward at the top",
+        "Using momentum after first 3 reps"
+      ],
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "12",
+          "notes": "Hammer curl, alternating."
+        },
+        {
+          "weeks": "3–4",
+          "sets": 3,
+          "reps": "10",
+          "notes": "Can introduce incline DB curl for stretch."
+        },
+        {
+          "weeks": "5–6",
+          "sets": 3,
+          "reps": "10",
+          "notes": "Add cable curl as a second bicep exercise."
+        },
+        {
+          "weeks": "7–8",
+          "sets": 4,
+          "reps": "10",
+          "notes": "Superset hammer + cable curl."
+        }
+      ]
+    }
+  ],
+  "legsExercises": [
+    {
+      "id": "goblet-squat",
+      "name": "Goblet Squat",
+      "category": "legs",
+      "equipment": "One heavy dumbbell or kettlebell",
+      "gripNote": "Neutral grip, cupping the dumbbell head. No wrist stress.",
+      "setup": "Feet shoulder-width, slight toe out (15–30°). Hold DB vertically at chest. Elbows point DOWN.",
+      "execution": "Sit DOWN between the knees — not just forward. Hit parallel or below. Drive through the full foot to stand. Keep chest up throughout.",
+      "cues": [
+        "Knees track over toes — push them out",
+        "Chest stays tall — don't cave forward at the bottom",
+        "Drive through heel AND midfoot on the way up"
+      ],
+      "commonMistakes": [
+        "Caving knees inward",
+        "Too much forward lean (usually means ankles need work)",
+        "Partial range of motion — get below parallel"
+      ],
+      "ramanNote": "Your primary quad builder for now. The goblet position naturally keeps you upright and doesn't load the wrist the way a barbell back squat would. When the wrist clears, we can revisit barbell squats.",
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "12",
+          "notes": "Moderate weight. Prioritise depth."
+        },
+        {
+          "weeks": "3–4",
+          "sets": 4,
+          "reps": "10",
+          "notes": "Heavier DB."
+        },
+        {
+          "weeks": "5–6",
+          "sets": 4,
+          "reps": "8",
+          "notes": "Consider belt squat if gym has one."
+        },
+        {
+          "weeks": "7–8",
+          "sets": 4,
+          "reps": "8",
+          "notes": "Pause 2 sec at the bottom of every rep."
+        }
+      ]
+    },
+    {
+      "id": "leg-press",
+      "name": "Leg Press",
+      "category": "legs",
+      "equipment": "Leg press machine",
+      "setup": "Feet mid-platform, shoulder-width. Do NOT lock knees at the top. Lower until thighs ~90° to torso.",
+      "execution": "Lower the platform under control (3 seconds). At the bottom — knee tracks over toe, lower back stays FLAT. Drive through the full foot.",
+      "cues": [
+        "Feet position changes the muscle emphasis — mid platform hits quads well",
+        "Keep lower back glued to the pad on the way down",
+        "Don't let hips rise off the seat at the bottom"
+      ],
+      "commonMistakes": [
+        "Going too heavy and losing lumbar control",
+        "Full knee lockout at the top (joint stress)",
+        "Feet too high (becomes glute exercise) or too low (knee stress)"
+      ],
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "12"
+        },
+        {
+          "weeks": "3–4",
+          "sets": 4,
+          "reps": "10",
+          "notes": "Add a plate."
+        },
+        {
+          "weeks": "5–6",
+          "sets": 4,
+          "reps": "8"
+        },
+        {
+          "weeks": "7–8",
+          "sets": 4,
+          "reps": "8",
+          "notes": "Heavy. Rest 3 min between sets."
+        }
+      ]
+    },
+    {
+      "id": "seated-leg-curl",
+      "name": "Seated Leg Curl",
+      "category": "legs",
+      "equipment": "Seated leg curl machine",
+      "setup": "Adjust so back of knee sits at the edge of the seat. Ankle pad just above the ankle bone. Sit upright.",
+      "execution": "Curl the weight SLOWLY — 3–4 second eccentric (the return, when the leg is straightening) is the rehab tool. Contract fully at the bottom.",
+      "cues": [
+        "SLOW negative — 3 to 4 seconds on the way back up",
+        "Don't let the foot/ankle bounce at the top",
+        "Hips should stay flat — no rising off the seat"
+      ],
+      "commonMistakes": [
+        "Fast, bouncy reps — defeats the tendon remodelling purpose",
+        "Lying leg curl instead of seated (seated pre-stretches the hamstring, seated is SAFER for your condition)",
+        "Using too much weight and compensating with hip flexion"
+      ],
+      "ramanNote": "This is simultaneously your strength exercise AND your rehab exercise. The 3–4 second eccentric is not optional — it's the actual treatment for hamstring tendon strain. Take it seriously on every single rep.",
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "10",
+          "tempo": "2-0-4-0",
+          "notes": "Light. 4-second negative is mandatory."
+        },
+        {
+          "weeks": "3–4",
+          "sets": 3,
+          "reps": "10",
+          "tempo": "2-0-4-0",
+          "notes": "Can slightly increase weight if 0/10 pain."
+        },
+        {
+          "weeks": "5–6",
+          "sets": 4,
+          "reps": "8",
+          "tempo": "2-0-4-0",
+          "notes": "Heavier."
+        },
+        {
+          "weeks": "7–8",
+          "sets": 4,
+          "reps": "8",
+          "tempo": "2-0-3-0",
+          "notes": "Progress weight if pain remains below 3/10."
+        }
+      ]
+    },
+    {
+      "id": "romanian-deadlift",
+      "name": "Romanian Deadlift (RDL) — Light",
+      "category": "legs",
+      "equipment": "Dumbbells or barbell (straps required)",
+      "gripNote": "STRAPS REQUIRED on barbell. Neutral grip on DBs.",
+      "setup": "Stand tall, feet hip-width. Soft knees. Push hips back as you lower the weight — it's a HINGE, not a squat.",
+      "execution": "Lower until you feel a stretch in the HAMSTRINGS (not lower back). Stop there. Drive hips forward to stand.",
+      "cues": [
+        "Push the floor back with your heels as you stand",
+        "Bar/DBs stay close to the body — shins if using barbell",
+        "Stop the moment the lower back starts to round — that's your ROM today"
+      ],
+      "commonMistakes": [
+        "Going too low and rounding the lower back",
+        "Bending the knees too much (turns into a squat)",
+        "Rushing the descent — the stretch phase is the point"
+      ],
+      "ramanNote": "We go LIGHT here because of the hamstring tendon situation. You should feel a mild stretch but absolutely NO pain at the distal insertion (back of knee/fibular head). If you feel it there at ANY load — skip this exercise and stick to leg curls only.",
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "12",
+          "notes": "DBs, light, monitor for knee pain."
+        },
+        {
+          "weeks": "3–4",
+          "sets": 3,
+          "reps": "10",
+          "notes": "Add weight ONLY if zero pain at insertion."
+        },
+        {
+          "weeks": "5–6",
+          "sets": 4,
+          "reps": "8",
+          "notes": "If pain-free, can shift to barbell with straps."
+        },
+        {
+          "weeks": "7–8",
+          "sets": 4,
+          "reps": "8",
+          "notes": "Standard working weight if fully pain-free."
+        }
+      ]
+    },
+    {
+      "id": "calf-raise",
+      "name": "Standing Calf Raise",
+      "category": "legs",
+      "equipment": "Smith machine, calf raise machine, or step",
+      "setup": "Balls of feet on platform, heels hanging off. Full range of motion.",
+      "execution": "Lower heels below the step (full stretch). Rise as high as possible. Hold at the top for 1 second.",
+      "cues": [
+        "Full stretch at the bottom — most people skip this",
+        "Don't bounce at the bottom",
+        "Squeeze at the top — think standing on tiptoes"
+      ],
+      "commonMistakes": [
+        "Partial range of motion (never getting the full stretch)",
+        "Going too fast",
+        "Bending the knees"
+      ],
+      "progression": [
+        {
+          "weeks": "1–2",
+          "sets": 3,
+          "reps": "20"
+        },
+        {
+          "weeks": "3–4",
+          "sets": 3,
+          "reps": "15",
+          "notes": "Add weight."
+        },
+        {
+          "weeks": "5–6",
+          "sets": 4,
+          "reps": "15"
+        },
+        {
+          "weeks": "7–8",
+          "sets": 4,
+          "reps": "12",
+          "notes": "Heavy, slow, full range."
+        }
+      ]
+    }
+  ],
+  "cardio": {
+    "type": "Incline Treadmill Walk",
+    "weeks": [
+      {
+        "weeks": "1–2",
+        "duration": 30,
+        "incline": "8–10%",
+        "speed": "5–5.5 km/h",
+        "notes": "Short strides. No running."
+      },
+      {
+        "weeks": "3–4",
+        "duration": 35,
+        "incline": "10%",
+        "speed": "5.5 km/h",
+        "notes": "Can add slight tempo walk intervals."
+      },
+      {
+        "weeks": "5–6",
+        "duration": 40,
+        "incline": "10–12%",
+        "speed": "5.5–6 km/h",
+        "notes": "If left leg pain-free, try 5 min slow jog."
+      },
+      {
+        "weeks": "7–8",
+        "duration": 40,
+        "incline": "10%",
+        "speed": "6 km/h",
+        "notes": "Jog 2×5 min intervals if leg allows."
+      }
+    ],
+    "coachNote": "Incline walking is the fat-loss cardio of choice — it burns almost as many calories as jogging at these inclines with a fraction of the impact on the tendon. Short strides only in the early weeks."
+  },
+  "morningRehab": [
+    {
+      "id": "wrist-circles",
+      "name": "Wrist Circles",
+      "sets": 2,
+      "reps": "10 each direction",
+      "notes": "Gentle. Stop if sharp pain. This is mobility, not stretching."
+    },
+    {
+      "id": "finger-extension",
+      "name": "Finger Extension Stretch",
+      "sets": 2,
+      "reps": "30 sec hold",
+      "notes": "Extend fingers back gently. Do NOT force. Ganglion wrist injurys respond well to gentle mobility."
+    },
+    {
+      "id": "isometric-hamstring",
+      "name": "Isometric Hamstring Contraction",
+      "sets": 3,
+      "reps": "5 × 10-second holds",
+      "notes": "Sit in a chair. Press heel into the floor like trying to bend the knee — but don't actually move. Hold for 10 seconds. Pain should be 0/10."
+    },
+    {
+      "id": "hip-circle",
+      "name": "Hip CARs (Controlled Articular Rotations)",
+      "sets": 1,
+      "reps": "5 each direction, each side",
+      "notes": "Standing, hands on wall. Slowly circle the leg through its full range. This keeps the hip healthy and reduces load on the hamstring insertion."
+    },
+    {
+      "id": "ankle-circles",
+      "name": "Ankle Mobility",
+      "sets": 1,
+      "reps": "10 each direction, each side",
+      "notes": "Ankle mobility directly affects your goblet squat depth."
+    }
+  ],
+  "supplements": [
+    {
+      "name": "Hydrolysed Collagen + Vitamin C",
+      "dose": "10–15g collagen + 500mg Vitamin C",
+      "timing": "30–60 min before training",
+      "purpose": "Tendon repair — hamstring and wrist ligament support",
+      "priority": "HIGH",
+      "note": "This is the most evidence-backed intervention for tendon strain. The Vitamin C is essential — collagen synthesis is Vitamin C dependent."
+    },
+    {
+      "name": "Creatine Monohydrate",
+      "dose": "5g daily",
+      "timing": "Any time — consistency matters more than timing",
+      "purpose": "Strength, muscle retention, cognitive function",
+      "priority": "HIGH",
+      "note": "No loading phase needed. Takes ~4 weeks to fully saturate muscles."
+    },
+    {
+      "name": "Omega-3 Fish Oil",
+      "dose": "3–4g EPA/DHA combined",
+      "timing": "With the largest meal of the day",
+      "purpose": "Anti-inflammatory. Tendon and joint health.",
+      "priority": "HIGH"
+    },
+    {
+      "name": "Magnesium Glycinate",
+      "dose": "300–400mg",
+      "timing": "Before bed",
+      "purpose": "Sleep quality, muscle recovery, nerve function",
+      "priority": "MEDIUM"
+    },
+    {
+      "name": "Vitamin D3 + K2",
+      "dose": "4000–5000 IU D3 + 100mcg K2",
+      "timing": "With a fatty meal",
+      "purpose": "Bone density, testosterone support, immune function",
+      "priority": "MEDIUM",
+      "note": "Most Bangaloreans are deficient despite the sun. Get levels tested if you haven't."
+    },
+    {
+      "name": "Topical Diclofenac Gel",
+      "dose": "Apply to wrist and outer knee as needed",
+      "timing": "Post-workout or before bed",
+      "purpose": "Local anti-inflammatory without systemic NSAID effects",
+      "priority": "AS NEEDED",
+      "note": "Better than oral ibuprofen for localised tendon/joint issues. Use for the first 3–4 weeks."
+    }
+  ],
+  "coachingRules": [
+    {
+      "number": 1,
+      "title": "Pain is data, not a badge",
+      "rule": "If pain exceeds 3/10 during any exercise — stop immediately. Rest 2 minutes. Try once more with reduced load. If still above 3/10, skip and move to the next exercise. Log it."
+    },
+    {
+      "number": 2,
+      "title": "Straps are not optional",
+      "rule": "On every pulling and deadlift movement. Every time. No exceptions. The goal is lat fatigue, not grip fatigue."
+    },
+    {
+      "number": 3,
+      "title": "Neutral grip on all pressing",
+      "rule": "Until Dr. Naveen clears the wrist injury or it resolves, every pressing movement uses neutral grip. No exceptions."
+    },
+    {
+      "number": 4,
+      "title": "Log every session",
+      "rule": "Weight used, reps completed, pain level, how you felt. This data is how we progress. No log = no evidence = no programme."
+    },
+    {
+      "number": 5,
+      "title": "Consistency beats intensity",
+      "rule": "An 80% effort session that happens beats a perfect session that gets skipped. Show up even when you feel off. Reduce the load, not the frequency."
+    },
+    {
+      "number": 6,
+      "title": "Collagen 45 minutes before training",
+      "rule": "Set a phone reminder. This is medical-grade tendon rehab. It only works if timed correctly."
+    },
+    {
+      "number": 7,
+      "title": "Follow up with Dr. Naveen at Week 8",
+      "rule": "Book the appointment now. End of Week 8 is the target review date. Don't wait until you feel 100% — schedule it today."
+    }
+  ],
+  "constraints": {
+    "wrist": {
+      "condition": "Right wrist injury (0.5 × 1.1 cm) — diagnosed Dr. Naveen Kumar",
+      "rules": [
+        "Neutral grip ONLY on all pressing movements",
+        "Lifting straps required on all pulling and deadlift movements",
+        "No pronated barbell pressing",
+        "No wrist flexion/extension under load"
+      ]
+    },
+    "leg": {
+      "condition": "Distal hamstring tendon strain — left leg, insertion at fibular head",
+      "rules": [
+        "No hamstring stretching",
+        "Seated leg curl preferred over lying leg curl",
+        "Eccentric loading is the rehab tool — slow 3–4 second negatives",
+        "Pain ceiling: 3/10 during any exercise — stop if exceeded",
+        "No long strides during cardio in early weeks"
+      ]
+    },
+    "painProtocol": {
+      "ceiling": 3,
+      "unit": "out of 10",
+      "action": "Stop the set. Rest 2 min. Attempt once more at reduced load. If still above 3/10 — skip the exercise, note it, move on."
+    }
+  }
+}

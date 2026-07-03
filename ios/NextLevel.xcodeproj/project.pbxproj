@@ -1,0 +1,876 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		011B68F564492342DA7D22BE /* bicep-curl-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8A8A39D504EF4704EC75C059 /* bicep-curl-0.jpg */; };
+		01B29058D240E5ED316911EE /* seated-leg-curl-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B16529EB1D8DD69CEF91FDCC /* seated-leg-curl-1.jpg */; };
+		0979BF70BC27016FBE3DE85C /* RehabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD977670A5D0EDA3E2BF5B4E /* RehabView.swift */; };
+		0A6ABACBEE12F660DFBDBC0B /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4CA220A47D9D5C4299427F7 /* NotificationManager.swift */; };
+		0BAF3E0B7357A704F7322AB8 /* SessionActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = F053F3B6842C48CADBE16038 /* SessionActivity.swift */; };
+		0BBB0F48F7ED4EFEB4C0E538 /* seated-leg-curl-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DC184B52D7C5C946FD9990D9 /* seated-leg-curl-0.jpg */; };
+		0C5E851E4B8E1174D58D2835 /* LiveActivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66D47FEAD453DD158EF75010 /* LiveActivityManager.swift */; };
+		0E029702DEB2928D1FB7447E /* NextLevelWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3CB986DB45FFBFED9ECA71E /* NextLevelWidget.swift */; };
+		129C9976C70853303EBB7EA4 /* seated-cable-row-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F7784505DA5EB82F4CBD615D /* seated-cable-row-1.jpg */; };
+		135AE6087438A53A9483072A /* incline-db-press-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EF5D3A356FD63D3461A7382B /* incline-db-press-0.jpg */; };
+		164798604F0D8DDE0E5DE4C9 /* tricep-pushdown-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D3AD1EA09498D012E2335065 /* tricep-pushdown-0.jpg */; };
+		21F781FCAA506E9D9386E088 /* WatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BBA4FB48E1C4FDE6A759355 /* WatchApp.swift */; };
+		23EFE6992FC629F57B56ADBF /* NextLevelWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2E69AB144D1A0D728B693402 /* NextLevelWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		2D1539C00234D776B39E7B15 /* bicep-curl-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = BD918A65BAB4A699FE587005 /* bicep-curl-1.jpg */; };
+		2D52731B54CC8F463F6DEBB8 /* MusicMiniPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63A244B9022AB1C5CB35185C /* MusicMiniPlayer.swift */; };
+		2E5979808BB26CB6DAA14A1C /* lat-pulldown-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 99B86A879467B5EFC9C054B4 /* lat-pulldown-0.jpg */; };
+		322CAB864FC1DC3695758846 /* calf-raise-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A022B758B85220CBB0D4EE60 /* calf-raise-1.jpg */; };
+		3405ABAE31DE114925499263 /* SessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33C0B3FF15B48E1AB4C322E9 /* SessionView.swift */; };
+		36D5E7F7A4D68F1359DE7FA8 /* romanian-deadlift-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DCE8CA5B642FF6337356FB78 /* romanian-deadlift-1.jpg */; };
+		3C3022B541EB46B38A83D4B3 /* romanian-deadlift-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 567E016E697D5D08ACDE5045 /* romanian-deadlift-0.jpg */; };
+		408A5F0A02AE203C555A32B0 /* program.json in Resources */ = {isa = PBXBuildFile; fileRef = D80FC36AE504D5E8780595A4 /* program.json */; };
+		4ED6027F9B61889650EBCDB5 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 314B00E93CB52DA874C5226B /* Theme.swift */; };
+		50888AB51A2CE28FD3D38137 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5A5D36E77EC43A7EC1E70789 /* Assets.xcassets */; };
+		51D73D2D734936A870A5FE64 /* single-arm-db-row-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CD57779F5577A60C2F142391 /* single-arm-db-row-1.jpg */; };
+		5250F25466E4F6174FEB695D /* tricep-pushdown-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D3AD1EA09498D012E2335065 /* tricep-pushdown-0.jpg */; };
+		5530F4451B16404AD3E437CA /* lateral-raise-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B51B54E93C681018A6C2CF83 /* lateral-raise-1.jpg */; };
+		57B8FD091F989DCA416D3B81 /* lateral-raise-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F7148D61296BF5925AD38377 /* lateral-raise-0.jpg */; };
+		5EA7AD7FCBDEAB75CF116A1B /* tricep-pushdown-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 042F85ECDEAED84DE557BF31 /* tricep-pushdown-1.jpg */; };
+		5F3D0BBADFE7B42D1E51E630 /* ProgramData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06553BB5EE5DB0C23690C3AC /* ProgramData.swift */; };
+		635F84081037D15B7C3E6D31 /* leg-press-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 766E95E0AEF7254220281ABF /* leg-press-1.jpg */; };
+		64C25057174152C13C8A35E8 /* leg-press-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 85E8B832CCF403F51B3E245D /* leg-press-0.jpg */; };
+		6742C1B187B37C93D003D26C /* seated-cable-row-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F7784505DA5EB82F4CBD615D /* seated-cable-row-1.jpg */; };
+		71B50926ABF0EAAB3584C2C9 /* LogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 277146E561635097418C06F5 /* LogView.swift */; };
+		72A3E4494C26D9D7B9248E31 /* goblet-squat-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9ECF0743CD3A479C032BC2F3 /* goblet-squat-1.jpg */; };
+		761200D474CA0F2EC58C6F0B /* shoulder-press-db-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0CDF87686FD96007E2F11BD7 /* shoulder-press-db-1.jpg */; };
+		77AFCAD2CB2E741EAC9A1BB8 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87D5CAEB6DEFF89746431863 /* TodayView.swift */; };
+		7AB6FF5DC622385726E18277 /* lat-pulldown-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4FD6ED03A3AB679A7648C707 /* lat-pulldown-1.jpg */; };
+		7B92CFF47BFA848AC9864CA8 /* HabitEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80D568538D0FDAC5AF34A602 /* HabitEngine.swift */; };
+		7D34E55780D96CAC769F1DF5 /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D055EEB86D4A09793CB9B65 /* HealthKitManager.swift */; };
+		7E5E1FDDE3E9B1B59DAC4944 /* cable-fly-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5F73522836DE6FB1308E0F76 /* cable-fly-1.jpg */; };
+		84539424D4C022A3D26B37D5 /* shoulder-press-db-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CD7E7D708408BA07027E77D3 /* shoulder-press-db-0.jpg */; };
+		873DA8449B80DCD0D247D4B7 /* goblet-squat-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C2196D19723D42E704912B5B /* goblet-squat-0.jpg */; };
+		8D1DC8670D8AF129D2B3AE2D /* leg-press-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 85E8B832CCF403F51B3E245D /* leg-press-0.jpg */; };
+		8F4FAE51A871673BD35F6BE6 /* calf-raise-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 2B79F7670C939BE45C469105 /* calf-raise-0.jpg */; };
+		90B7BFFD86F549BAFDC9D7A3 /* face-pull-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4DEB2DAF1B2CEC937B0963FA /* face-pull-1.jpg */; };
+		946AFEB355F4134BCCFD809E /* lat-pulldown-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 99B86A879467B5EFC9C054B4 /* lat-pulldown-0.jpg */; };
+		9591DED0280C9346C2D41567 /* calf-raise-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A022B758B85220CBB0D4EE60 /* calf-raise-1.jpg */; };
+		96B399A239339B2B03A69A98 /* goblet-squat-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C2196D19723D42E704912B5B /* goblet-squat-0.jpg */; };
+		97CE3BED204A1DA472F3A68A /* face-pull-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4DEB2DAF1B2CEC937B0963FA /* face-pull-1.jpg */; };
+		97EF2ED04FC65D1AC5C8D004 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2058B2ABACA740C9CC932E5 /* Models.swift */; };
+		97FEB187F22CBFBC81A62117 /* SupplementChecklist.swift in Sources */ = {isa = PBXBuildFile; fileRef = 777D28626B25D43A1A33C46F /* SupplementChecklist.swift */; };
+		9899A63C818AAD8F45DA06C9 /* shoulder-press-db-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0CDF87686FD96007E2F11BD7 /* shoulder-press-db-1.jpg */; };
+		99C92BC6EE23E12CD4135E8B /* CoachVoice.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9EDE4BB9C829D2AC4C320D3 /* CoachVoice.swift */; };
+		9D1AF6055044ADFFC9BCB771 /* WarmupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83E4F3412E4605799500240B /* WarmupView.swift */; };
+		9E8E53E9B16DDA9D0F50CD9C /* cable-fly-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5F73522836DE6FB1308E0F76 /* cable-fly-1.jpg */; };
+		A0B6DC131096CF76B404A7AD /* lateral-raise-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F7148D61296BF5925AD38377 /* lateral-raise-0.jpg */; };
+		A1B22F7CDF17E92EA562CBDF /* tricep-pushdown-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 042F85ECDEAED84DE557BF31 /* tricep-pushdown-1.jpg */; };
+		A2460EE18AF48283F2457EE8 /* incline-db-press-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EF5D3A356FD63D3461A7382B /* incline-db-press-0.jpg */; };
+		A3206C0E60E5C6DE6A27F141 /* program.json in Resources */ = {isa = PBXBuildFile; fileRef = D80FC36AE504D5E8780595A4 /* program.json */; };
+		A4C079AE335E5A8FB4D7D5BC /* seated-cable-row-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EAC2D45C3DA4DCAA1B983A51 /* seated-cable-row-0.jpg */; };
+		A4E837B85BAD313CECB6B568 /* WatchHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EE9C7BA3C25C2D0A52BB3D7 /* WatchHomeView.swift */; };
+		A85CE8523D4926C9F46FCF4D /* cable-fly-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = BCE30D9BB7869C9BB3B835CD /* cable-fly-0.jpg */; };
+		A99F366CDC9D26861F9E41C2 /* face-pull-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6B5579959B28A5884C9BF88D /* face-pull-0.jpg */; };
+		ACC15292C795331948294C45 /* incline-db-press-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4208067C802717BEA19A3CC2 /* incline-db-press-1.jpg */; };
+		B3BE2F29C88DB3F72BA02ACC /* calf-raise-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 2B79F7670C939BE45C469105 /* calf-raise-0.jpg */; };
+		B668677953E34117816D94DF /* seated-leg-curl-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B16529EB1D8DD69CEF91FDCC /* seated-leg-curl-1.jpg */; };
+		BA0ACD7D3AD605536101182C /* DailyRehabCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD1358D8544898D4943E37AD /* DailyRehabCard.swift */; };
+		BBE594E36BD1BE58ABF2F1C5 /* incline-db-press-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4208067C802717BEA19A3CC2 /* incline-db-press-1.jpg */; };
+		BCABBAD82C1B20CB69DC14AB /* romanian-deadlift-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DCE8CA5B642FF6337356FB78 /* romanian-deadlift-1.jpg */; };
+		C20DBEBCD5EDF5DEA1403E7B /* PhoneSyncManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 958C98E096B6BCEC84704CD4 /* PhoneSyncManager.swift */; };
+		C342D0254991937A6CADA8A7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 602AB502F50B721B6CBBB52E /* ContentView.swift */; };
+		C4B3BFEAE607B28641ADE7E9 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 314B00E93CB52DA874C5226B /* Theme.swift */; };
+		C567ED39442C9055151A423E /* lateral-raise-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B51B54E93C681018A6C2CF83 /* lateral-raise-1.jpg */; };
+		C6A26F6E93591C3ED5D3D832 /* single-arm-db-row-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CD57779F5577A60C2F142391 /* single-arm-db-row-1.jpg */; };
+		C7F47F882ACFBC1C7DE9DF3F /* goblet-squat-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9ECF0743CD3A479C032BC2F3 /* goblet-squat-1.jpg */; };
+		CD8D941D0D858184CC9F7A66 /* SessionActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = F053F3B6842C48CADBE16038 /* SessionActivity.swift */; };
+		D4720E49616DE2D9F32C5A80 /* cable-fly-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = BCE30D9BB7869C9BB3B835CD /* cable-fly-0.jpg */; };
+		D81056D01C2B7C0807F4B9DF /* lat-pulldown-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 4FD6ED03A3AB679A7648C707 /* lat-pulldown-1.jpg */; };
+		DA752FDF3E1EF1F1DF5D6F9C /* NextLevelApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D375F070DDB21DFBBE3531C /* NextLevelApp.swift */; };
+		DD9794BD729DD69E146A40FA /* bicep-curl-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = BD918A65BAB4A699FE587005 /* bicep-curl-1.jpg */; };
+		DEDE324AC813F75D85D46F32 /* single-arm-db-row-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DC91600BC2CF4166BF07CCA1 /* single-arm-db-row-0.jpg */; };
+		EA4BCF47BA34A9B77E8F6D9A /* romanian-deadlift-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 567E016E697D5D08ACDE5045 /* romanian-deadlift-0.jpg */; };
+		EC2DA84C8419CAB16D9353BF /* seated-cable-row-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EAC2D45C3DA4DCAA1B983A51 /* seated-cable-row-0.jpg */; };
+		EF3AEE15B24B1F5F4FC31934 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2058B2ABACA740C9CC932E5 /* Models.swift */; };
+		EF7BE0074B26E5B8AE131724 /* face-pull-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6B5579959B28A5884C9BF88D /* face-pull-0.jpg */; };
+		F0AE65A71197EA9B5DB72699 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E1942E6F64FE79918A26501 /* SharedStore.swift */; };
+		F0CA099DE11DF9EE5028B373 /* MusicPlayerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED720ACF8D5EF9CDD38F08E5 /* MusicPlayerManager.swift */; };
+		F22226BB5C7EF97AF4650428 /* SessionLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = A56FDFADCC29D95D23740AA1 /* SessionLiveActivity.swift */; };
+		F425D8271ACDD6C08AD4DBBF /* single-arm-db-row-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DC91600BC2CF4166BF07CCA1 /* single-arm-db-row-0.jpg */; };
+		F530803D6FDAFB8446E3066E /* NextLevelWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = B966A3AE3D002FC382E48BDD /* NextLevelWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F5AD3B6732844492AD4B8723 /* bicep-curl-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8A8A39D504EF4704EC75C059 /* bicep-curl-0.jpg */; };
+		F73F4E392117AB27CAAD72F8 /* leg-press-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 766E95E0AEF7254220281ABF /* leg-press-1.jpg */; };
+		FB2D983F7D4C3A15DF7E8F18 /* seated-leg-curl-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DC184B52D7C5C946FD9990D9 /* seated-leg-curl-0.jpg */; };
+		FD9F1439B96DDF3DF07D76D0 /* ProgramData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06553BB5EE5DB0C23690C3AC /* ProgramData.swift */; };
+		FE2B354993772120FD4A2229 /* ProgramListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD847B70A757E4CC1DE4B36A /* ProgramListView.swift */; };
+		FE538EB871DE06FF1A97B294 /* shoulder-press-db-0.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CD7E7D708408BA07027E77D3 /* shoulder-press-db-0.jpg */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		21B7BEB25610B6B027B9781D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B99F8D745CF6336723327785 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F225A1C2749A6F0C3E0B939A;
+			remoteInfo = NextLevelWatch;
+		};
+		623804847C42DBDC917450A2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B99F8D745CF6336723327785 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 78F876089A170E3B4AFDCD8C;
+			remoteInfo = NextLevelWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C90F91C2F6171E77CE20294C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				23EFE6992FC629F57B56ADBF /* NextLevelWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA142FB33745C2695BDEF51C /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				F530803D6FDAFB8446E3066E /* NextLevelWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		042F85ECDEAED84DE557BF31 /* tricep-pushdown-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "tricep-pushdown-1.jpg"; sourceTree = "<group>"; };
+		06553BB5EE5DB0C23690C3AC /* ProgramData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramData.swift; sourceTree = "<group>"; };
+		0CDF87686FD96007E2F11BD7 /* shoulder-press-db-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "shoulder-press-db-1.jpg"; sourceTree = "<group>"; };
+		277146E561635097418C06F5 /* LogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogView.swift; sourceTree = "<group>"; };
+		2B79F7670C939BE45C469105 /* calf-raise-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "calf-raise-0.jpg"; sourceTree = "<group>"; };
+		2E69AB144D1A0D728B693402 /* NextLevelWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = NextLevelWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		314B00E93CB52DA874C5226B /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		33C0B3FF15B48E1AB4C322E9 /* SessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionView.swift; sourceTree = "<group>"; };
+		4208067C802717BEA19A3CC2 /* incline-db-press-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "incline-db-press-1.jpg"; sourceTree = "<group>"; };
+		45C5AB03EC881E6AA7B55FE1 /* NextLevelWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NextLevelWidget.entitlements; sourceTree = "<group>"; };
+		4D055EEB86D4A09793CB9B65 /* HealthKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitManager.swift; sourceTree = "<group>"; };
+		4DEB2DAF1B2CEC937B0963FA /* face-pull-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "face-pull-1.jpg"; sourceTree = "<group>"; };
+		4EE9C7BA3C25C2D0A52BB3D7 /* WatchHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchHomeView.swift; sourceTree = "<group>"; };
+		4FD6ED03A3AB679A7648C707 /* lat-pulldown-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "lat-pulldown-1.jpg"; sourceTree = "<group>"; };
+		567E016E697D5D08ACDE5045 /* romanian-deadlift-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "romanian-deadlift-0.jpg"; sourceTree = "<group>"; };
+		57E36F0BDCBAD5E8F757948B /* NextLevel.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NextLevel.entitlements; sourceTree = "<group>"; };
+		5A5D36E77EC43A7EC1E70789 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5BBA4FB48E1C4FDE6A759355 /* WatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchApp.swift; sourceTree = "<group>"; };
+		5F73522836DE6FB1308E0F76 /* cable-fly-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "cable-fly-1.jpg"; sourceTree = "<group>"; };
+		602AB502F50B721B6CBBB52E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		63A244B9022AB1C5CB35185C /* MusicMiniPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicMiniPlayer.swift; sourceTree = "<group>"; };
+		66D47FEAD453DD158EF75010 /* LiveActivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityManager.swift; sourceTree = "<group>"; };
+		6B5579959B28A5884C9BF88D /* face-pull-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "face-pull-0.jpg"; sourceTree = "<group>"; };
+		766E95E0AEF7254220281ABF /* leg-press-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "leg-press-1.jpg"; sourceTree = "<group>"; };
+		777D28626B25D43A1A33C46F /* SupplementChecklist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupplementChecklist.swift; sourceTree = "<group>"; };
+		80D568538D0FDAC5AF34A602 /* HabitEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitEngine.swift; sourceTree = "<group>"; };
+		83E4F3412E4605799500240B /* WarmupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WarmupView.swift; sourceTree = "<group>"; };
+		85E8B832CCF403F51B3E245D /* leg-press-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "leg-press-0.jpg"; sourceTree = "<group>"; };
+		87D5CAEB6DEFF89746431863 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		8A8A39D504EF4704EC75C059 /* bicep-curl-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "bicep-curl-0.jpg"; sourceTree = "<group>"; };
+		8E1942E6F64FE79918A26501 /* SharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedStore.swift; sourceTree = "<group>"; };
+		958C98E096B6BCEC84704CD4 /* PhoneSyncManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneSyncManager.swift; sourceTree = "<group>"; };
+		99B86A879467B5EFC9C054B4 /* lat-pulldown-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "lat-pulldown-0.jpg"; sourceTree = "<group>"; };
+		9D375F070DDB21DFBBE3531C /* NextLevelApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextLevelApp.swift; sourceTree = "<group>"; };
+		9ECF0743CD3A479C032BC2F3 /* goblet-squat-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "goblet-squat-1.jpg"; sourceTree = "<group>"; };
+		A022B758B85220CBB0D4EE60 /* calf-raise-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "calf-raise-1.jpg"; sourceTree = "<group>"; };
+		A56FDFADCC29D95D23740AA1 /* SessionLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionLiveActivity.swift; sourceTree = "<group>"; };
+		B16529EB1D8DD69CEF91FDCC /* seated-leg-curl-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "seated-leg-curl-1.jpg"; sourceTree = "<group>"; };
+		B4CA220A47D9D5C4299427F7 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		B51B54E93C681018A6C2CF83 /* lateral-raise-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "lateral-raise-1.jpg"; sourceTree = "<group>"; };
+		B966A3AE3D002FC382E48BDD /* NextLevelWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NextLevelWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BCE30D9BB7869C9BB3B835CD /* cable-fly-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "cable-fly-0.jpg"; sourceTree = "<group>"; };
+		BD918A65BAB4A699FE587005 /* bicep-curl-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "bicep-curl-1.jpg"; sourceTree = "<group>"; };
+		BD977670A5D0EDA3E2BF5B4E /* RehabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RehabView.swift; sourceTree = "<group>"; };
+		C2058B2ABACA740C9CC932E5 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		C2196D19723D42E704912B5B /* goblet-squat-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "goblet-squat-0.jpg"; sourceTree = "<group>"; };
+		CD1358D8544898D4943E37AD /* DailyRehabCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyRehabCard.swift; sourceTree = "<group>"; };
+		CD57779F5577A60C2F142391 /* single-arm-db-row-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "single-arm-db-row-1.jpg"; sourceTree = "<group>"; };
+		CD7E7D708408BA07027E77D3 /* shoulder-press-db-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "shoulder-press-db-0.jpg"; sourceTree = "<group>"; };
+		D3AD1EA09498D012E2335065 /* tricep-pushdown-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "tricep-pushdown-0.jpg"; sourceTree = "<group>"; };
+		D3CB986DB45FFBFED9ECA71E /* NextLevelWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextLevelWidget.swift; sourceTree = "<group>"; };
+		D80FC36AE504D5E8780595A4 /* program.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = program.json; sourceTree = "<group>"; };
+		DC184B52D7C5C946FD9990D9 /* seated-leg-curl-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "seated-leg-curl-0.jpg"; sourceTree = "<group>"; };
+		DC91600BC2CF4166BF07CCA1 /* single-arm-db-row-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "single-arm-db-row-0.jpg"; sourceTree = "<group>"; };
+		DCE8CA5B642FF6337356FB78 /* romanian-deadlift-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "romanian-deadlift-1.jpg"; sourceTree = "<group>"; };
+		DD847B70A757E4CC1DE4B36A /* ProgramListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgramListView.swift; sourceTree = "<group>"; };
+		DE767B81D0CA73C9D08CC616 /* NextLevel.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NextLevel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E018FC2BCFE7606D664BADE1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E9EDE4BB9C829D2AC4C320D3 /* CoachVoice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachVoice.swift; sourceTree = "<group>"; };
+		EAC2D45C3DA4DCAA1B983A51 /* seated-cable-row-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "seated-cable-row-0.jpg"; sourceTree = "<group>"; };
+		ED720ACF8D5EF9CDD38F08E5 /* MusicPlayerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicPlayerManager.swift; sourceTree = "<group>"; };
+		EF5D3A356FD63D3461A7382B /* incline-db-press-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "incline-db-press-0.jpg"; sourceTree = "<group>"; };
+		F053F3B6842C48CADBE16038 /* SessionActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionActivity.swift; sourceTree = "<group>"; };
+		F7148D61296BF5925AD38377 /* lateral-raise-0.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "lateral-raise-0.jpg"; sourceTree = "<group>"; };
+		F7784505DA5EB82F4CBD615D /* seated-cable-row-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "seated-cable-row-1.jpg"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		22D88E62E912A0396C0F4D65 /* NextLevelWidget */ = {
+			isa = PBXGroup;
+			children = (
+				E018FC2BCFE7606D664BADE1 /* Info.plist */,
+				45C5AB03EC881E6AA7B55FE1 /* NextLevelWidget.entitlements */,
+				D3CB986DB45FFBFED9ECA71E /* NextLevelWidget.swift */,
+				A56FDFADCC29D95D23740AA1 /* SessionLiveActivity.swift */,
+			);
+			path = NextLevelWidget;
+			sourceTree = "<group>";
+		};
+		2A86395AD0AD5DA738532DF3 /* NextLevel */ = {
+			isa = PBXGroup;
+			children = (
+				5A5D36E77EC43A7EC1E70789 /* Assets.xcassets */,
+				E9EDE4BB9C829D2AC4C320D3 /* CoachVoice.swift */,
+				602AB502F50B721B6CBBB52E /* ContentView.swift */,
+				CD1358D8544898D4943E37AD /* DailyRehabCard.swift */,
+				80D568538D0FDAC5AF34A602 /* HabitEngine.swift */,
+				4D055EEB86D4A09793CB9B65 /* HealthKitManager.swift */,
+				66D47FEAD453DD158EF75010 /* LiveActivityManager.swift */,
+				277146E561635097418C06F5 /* LogView.swift */,
+				C2058B2ABACA740C9CC932E5 /* Models.swift */,
+				63A244B9022AB1C5CB35185C /* MusicMiniPlayer.swift */,
+				ED720ACF8D5EF9CDD38F08E5 /* MusicPlayerManager.swift */,
+				57E36F0BDCBAD5E8F757948B /* NextLevel.entitlements */,
+				9D375F070DDB21DFBBE3531C /* NextLevelApp.swift */,
+				B4CA220A47D9D5C4299427F7 /* NotificationManager.swift */,
+				958C98E096B6BCEC84704CD4 /* PhoneSyncManager.swift */,
+				06553BB5EE5DB0C23690C3AC /* ProgramData.swift */,
+				DD847B70A757E4CC1DE4B36A /* ProgramListView.swift */,
+				BD977670A5D0EDA3E2BF5B4E /* RehabView.swift */,
+				F053F3B6842C48CADBE16038 /* SessionActivity.swift */,
+				33C0B3FF15B48E1AB4C322E9 /* SessionView.swift */,
+				8E1942E6F64FE79918A26501 /* SharedStore.swift */,
+				777D28626B25D43A1A33C46F /* SupplementChecklist.swift */,
+				314B00E93CB52DA874C5226B /* Theme.swift */,
+				87D5CAEB6DEFF89746431863 /* TodayView.swift */,
+				83E4F3412E4605799500240B /* WarmupView.swift */,
+				CEE169B88F654EDE83441ADC /* Resources */,
+			);
+			path = NextLevel;
+			sourceTree = "<group>";
+		};
+		51B5C7E5EAD081C37796CB42 /* ExerciseImages */ = {
+			isa = PBXGroup;
+			children = (
+				8A8A39D504EF4704EC75C059 /* bicep-curl-0.jpg */,
+				BD918A65BAB4A699FE587005 /* bicep-curl-1.jpg */,
+				BCE30D9BB7869C9BB3B835CD /* cable-fly-0.jpg */,
+				5F73522836DE6FB1308E0F76 /* cable-fly-1.jpg */,
+				2B79F7670C939BE45C469105 /* calf-raise-0.jpg */,
+				A022B758B85220CBB0D4EE60 /* calf-raise-1.jpg */,
+				6B5579959B28A5884C9BF88D /* face-pull-0.jpg */,
+				4DEB2DAF1B2CEC937B0963FA /* face-pull-1.jpg */,
+				C2196D19723D42E704912B5B /* goblet-squat-0.jpg */,
+				9ECF0743CD3A479C032BC2F3 /* goblet-squat-1.jpg */,
+				EF5D3A356FD63D3461A7382B /* incline-db-press-0.jpg */,
+				4208067C802717BEA19A3CC2 /* incline-db-press-1.jpg */,
+				99B86A879467B5EFC9C054B4 /* lat-pulldown-0.jpg */,
+				4FD6ED03A3AB679A7648C707 /* lat-pulldown-1.jpg */,
+				F7148D61296BF5925AD38377 /* lateral-raise-0.jpg */,
+				B51B54E93C681018A6C2CF83 /* lateral-raise-1.jpg */,
+				85E8B832CCF403F51B3E245D /* leg-press-0.jpg */,
+				766E95E0AEF7254220281ABF /* leg-press-1.jpg */,
+				567E016E697D5D08ACDE5045 /* romanian-deadlift-0.jpg */,
+				DCE8CA5B642FF6337356FB78 /* romanian-deadlift-1.jpg */,
+				EAC2D45C3DA4DCAA1B983A51 /* seated-cable-row-0.jpg */,
+				F7784505DA5EB82F4CBD615D /* seated-cable-row-1.jpg */,
+				DC184B52D7C5C946FD9990D9 /* seated-leg-curl-0.jpg */,
+				B16529EB1D8DD69CEF91FDCC /* seated-leg-curl-1.jpg */,
+				CD7E7D708408BA07027E77D3 /* shoulder-press-db-0.jpg */,
+				0CDF87686FD96007E2F11BD7 /* shoulder-press-db-1.jpg */,
+				DC91600BC2CF4166BF07CCA1 /* single-arm-db-row-0.jpg */,
+				CD57779F5577A60C2F142391 /* single-arm-db-row-1.jpg */,
+				D3AD1EA09498D012E2335065 /* tricep-pushdown-0.jpg */,
+				042F85ECDEAED84DE557BF31 /* tricep-pushdown-1.jpg */,
+			);
+			path = ExerciseImages;
+			sourceTree = "<group>";
+		};
+		9048198A29F9E90674F504A1 = {
+			isa = PBXGroup;
+			children = (
+				2A86395AD0AD5DA738532DF3 /* NextLevel */,
+				F42DE5FE0FFC7C5ED8436603 /* NextLevelWatch */,
+				22D88E62E912A0396C0F4D65 /* NextLevelWidget */,
+				EC103F5713A3AC16A3CC4895 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CEE169B88F654EDE83441ADC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D80FC36AE504D5E8780595A4 /* program.json */,
+				51B5C7E5EAD081C37796CB42 /* ExerciseImages */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EC103F5713A3AC16A3CC4895 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DE767B81D0CA73C9D08CC616 /* NextLevel.app */,
+				B966A3AE3D002FC382E48BDD /* NextLevelWatch.app */,
+				2E69AB144D1A0D728B693402 /* NextLevelWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F42DE5FE0FFC7C5ED8436603 /* NextLevelWatch */ = {
+			isa = PBXGroup;
+			children = (
+				5BBA4FB48E1C4FDE6A759355 /* WatchApp.swift */,
+				4EE9C7BA3C25C2D0A52BB3D7 /* WatchHomeView.swift */,
+			);
+			path = NextLevelWatch;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		78C8D23241DE92AFAC27474D /* NextLevel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DBE8F5FB6FFEC5552424D56F /* Build configuration list for PBXNativeTarget "NextLevel" */;
+			buildPhases = (
+				C2456F2278A4898F4C75CE8C /* Sources */,
+				A42F9DA10D3B13D34DAC465A /* Resources */,
+				C90F91C2F6171E77CE20294C /* Embed Foundation Extensions */,
+				CA142FB33745C2695BDEF51C /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				63DF90EF792347F217ED38D9 /* PBXTargetDependency */,
+				75A7A9C14C28C543C25E0997 /* PBXTargetDependency */,
+			);
+			name = NextLevel;
+			packageProductDependencies = (
+			);
+			productName = NextLevel;
+			productReference = DE767B81D0CA73C9D08CC616 /* NextLevel.app */;
+			productType = "com.apple.product-type.application";
+		};
+		78F876089A170E3B4AFDCD8C /* NextLevelWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E92BB932A6FE8807C26A74AF /* Build configuration list for PBXNativeTarget "NextLevelWidget" */;
+			buildPhases = (
+				81648A1096E874F4C0C72518 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NextLevelWidget;
+			packageProductDependencies = (
+			);
+			productName = NextLevelWidget;
+			productReference = 2E69AB144D1A0D728B693402 /* NextLevelWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F225A1C2749A6F0C3E0B939A /* NextLevelWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 943EDFFC56BB86972F40C577 /* Build configuration list for PBXNativeTarget "NextLevelWatch" */;
+			buildPhases = (
+				E4BC0CA0ED05EF482DC84022 /* Sources */,
+				61624E9BD7A7E0411496E7CA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NextLevelWatch;
+			packageProductDependencies = (
+			);
+			productName = NextLevelWatch;
+			productReference = B966A3AE3D002FC382E48BDD /* NextLevelWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B99F8D745CF6336723327785 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					78C8D23241DE92AFAC27474D = {
+						DevelopmentTeam = ;
+						ProvisioningStyle = Automatic;
+					};
+					78F876089A170E3B4AFDCD8C = {
+						DevelopmentTeam = ;
+						ProvisioningStyle = Automatic;
+					};
+					F225A1C2749A6F0C3E0B939A = {
+						DevelopmentTeam = ;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 04DA531CF7C5345E1B268329 /* Build configuration list for PBXProject "NextLevel" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9048198A29F9E90674F504A1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EC103F5713A3AC16A3CC4895 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				78C8D23241DE92AFAC27474D /* NextLevel */,
+				F225A1C2749A6F0C3E0B939A /* NextLevelWatch */,
+				78F876089A170E3B4AFDCD8C /* NextLevelWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		61624E9BD7A7E0411496E7CA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				011B68F564492342DA7D22BE /* bicep-curl-0.jpg in Resources */,
+				2D1539C00234D776B39E7B15 /* bicep-curl-1.jpg in Resources */,
+				D4720E49616DE2D9F32C5A80 /* cable-fly-0.jpg in Resources */,
+				7E5E1FDDE3E9B1B59DAC4944 /* cable-fly-1.jpg in Resources */,
+				8F4FAE51A871673BD35F6BE6 /* calf-raise-0.jpg in Resources */,
+				9591DED0280C9346C2D41567 /* calf-raise-1.jpg in Resources */,
+				A99F366CDC9D26861F9E41C2 /* face-pull-0.jpg in Resources */,
+				90B7BFFD86F549BAFDC9D7A3 /* face-pull-1.jpg in Resources */,
+				96B399A239339B2B03A69A98 /* goblet-squat-0.jpg in Resources */,
+				72A3E4494C26D9D7B9248E31 /* goblet-squat-1.jpg in Resources */,
+				135AE6087438A53A9483072A /* incline-db-press-0.jpg in Resources */,
+				ACC15292C795331948294C45 /* incline-db-press-1.jpg in Resources */,
+				2E5979808BB26CB6DAA14A1C /* lat-pulldown-0.jpg in Resources */,
+				7AB6FF5DC622385726E18277 /* lat-pulldown-1.jpg in Resources */,
+				57B8FD091F989DCA416D3B81 /* lateral-raise-0.jpg in Resources */,
+				5530F4451B16404AD3E437CA /* lateral-raise-1.jpg in Resources */,
+				8D1DC8670D8AF129D2B3AE2D /* leg-press-0.jpg in Resources */,
+				F73F4E392117AB27CAAD72F8 /* leg-press-1.jpg in Resources */,
+				408A5F0A02AE203C555A32B0 /* program.json in Resources */,
+				EA4BCF47BA34A9B77E8F6D9A /* romanian-deadlift-0.jpg in Resources */,
+				36D5E7F7A4D68F1359DE7FA8 /* romanian-deadlift-1.jpg in Resources */,
+				A4C079AE335E5A8FB4D7D5BC /* seated-cable-row-0.jpg in Resources */,
+				129C9976C70853303EBB7EA4 /* seated-cable-row-1.jpg in Resources */,
+				0BBB0F48F7ED4EFEB4C0E538 /* seated-leg-curl-0.jpg in Resources */,
+				01B29058D240E5ED316911EE /* seated-leg-curl-1.jpg in Resources */,
+				FE538EB871DE06FF1A97B294 /* shoulder-press-db-0.jpg in Resources */,
+				9899A63C818AAD8F45DA06C9 /* shoulder-press-db-1.jpg in Resources */,
+				DEDE324AC813F75D85D46F32 /* single-arm-db-row-0.jpg in Resources */,
+				C6A26F6E93591C3ED5D3D832 /* single-arm-db-row-1.jpg in Resources */,
+				164798604F0D8DDE0E5DE4C9 /* tricep-pushdown-0.jpg in Resources */,
+				A1B22F7CDF17E92EA562CBDF /* tricep-pushdown-1.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A42F9DA10D3B13D34DAC465A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				50888AB51A2CE28FD3D38137 /* Assets.xcassets in Resources */,
+				F5AD3B6732844492AD4B8723 /* bicep-curl-0.jpg in Resources */,
+				DD9794BD729DD69E146A40FA /* bicep-curl-1.jpg in Resources */,
+				A85CE8523D4926C9F46FCF4D /* cable-fly-0.jpg in Resources */,
+				9E8E53E9B16DDA9D0F50CD9C /* cable-fly-1.jpg in Resources */,
+				B3BE2F29C88DB3F72BA02ACC /* calf-raise-0.jpg in Resources */,
+				322CAB864FC1DC3695758846 /* calf-raise-1.jpg in Resources */,
+				EF7BE0074B26E5B8AE131724 /* face-pull-0.jpg in Resources */,
+				97CE3BED204A1DA472F3A68A /* face-pull-1.jpg in Resources */,
+				873DA8449B80DCD0D247D4B7 /* goblet-squat-0.jpg in Resources */,
+				C7F47F882ACFBC1C7DE9DF3F /* goblet-squat-1.jpg in Resources */,
+				A2460EE18AF48283F2457EE8 /* incline-db-press-0.jpg in Resources */,
+				BBE594E36BD1BE58ABF2F1C5 /* incline-db-press-1.jpg in Resources */,
+				946AFEB355F4134BCCFD809E /* lat-pulldown-0.jpg in Resources */,
+				D81056D01C2B7C0807F4B9DF /* lat-pulldown-1.jpg in Resources */,
+				A0B6DC131096CF76B404A7AD /* lateral-raise-0.jpg in Resources */,
+				C567ED39442C9055151A423E /* lateral-raise-1.jpg in Resources */,
+				64C25057174152C13C8A35E8 /* leg-press-0.jpg in Resources */,
+				635F84081037D15B7C3E6D31 /* leg-press-1.jpg in Resources */,
+				A3206C0E60E5C6DE6A27F141 /* program.json in Resources */,
+				3C3022B541EB46B38A83D4B3 /* romanian-deadlift-0.jpg in Resources */,
+				BCABBAD82C1B20CB69DC14AB /* romanian-deadlift-1.jpg in Resources */,
+				EC2DA84C8419CAB16D9353BF /* seated-cable-row-0.jpg in Resources */,
+				6742C1B187B37C93D003D26C /* seated-cable-row-1.jpg in Resources */,
+				FB2D983F7D4C3A15DF7E8F18 /* seated-leg-curl-0.jpg in Resources */,
+				B668677953E34117816D94DF /* seated-leg-curl-1.jpg in Resources */,
+				84539424D4C022A3D26B37D5 /* shoulder-press-db-0.jpg in Resources */,
+				761200D474CA0F2EC58C6F0B /* shoulder-press-db-1.jpg in Resources */,
+				F425D8271ACDD6C08AD4DBBF /* single-arm-db-row-0.jpg in Resources */,
+				51D73D2D734936A870A5FE64 /* single-arm-db-row-1.jpg in Resources */,
+				5250F25466E4F6174FEB695D /* tricep-pushdown-0.jpg in Resources */,
+				5EA7AD7FCBDEAB75CF116A1B /* tricep-pushdown-1.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		81648A1096E874F4C0C72518 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E029702DEB2928D1FB7447E /* NextLevelWidget.swift in Sources */,
+				CD8D941D0D858184CC9F7A66 /* SessionActivity.swift in Sources */,
+				F22226BB5C7EF97AF4650428 /* SessionLiveActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C2456F2278A4898F4C75CE8C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99C92BC6EE23E12CD4135E8B /* CoachVoice.swift in Sources */,
+				C342D0254991937A6CADA8A7 /* ContentView.swift in Sources */,
+				BA0ACD7D3AD605536101182C /* DailyRehabCard.swift in Sources */,
+				7B92CFF47BFA848AC9864CA8 /* HabitEngine.swift in Sources */,
+				7D34E55780D96CAC769F1DF5 /* HealthKitManager.swift in Sources */,
+				0C5E851E4B8E1174D58D2835 /* LiveActivityManager.swift in Sources */,
+				71B50926ABF0EAAB3584C2C9 /* LogView.swift in Sources */,
+				97EF2ED04FC65D1AC5C8D004 /* Models.swift in Sources */,
+				2D52731B54CC8F463F6DEBB8 /* MusicMiniPlayer.swift in Sources */,
+				F0CA099DE11DF9EE5028B373 /* MusicPlayerManager.swift in Sources */,
+				DA752FDF3E1EF1F1DF5D6F9C /* NextLevelApp.swift in Sources */,
+				0A6ABACBEE12F660DFBDBC0B /* NotificationManager.swift in Sources */,
+				C20DBEBCD5EDF5DEA1403E7B /* PhoneSyncManager.swift in Sources */,
+				FD9F1439B96DDF3DF07D76D0 /* ProgramData.swift in Sources */,
+				FE2B354993772120FD4A2229 /* ProgramListView.swift in Sources */,
+				0979BF70BC27016FBE3DE85C /* RehabView.swift in Sources */,
+				0BAF3E0B7357A704F7322AB8 /* SessionActivity.swift in Sources */,
+				3405ABAE31DE114925499263 /* SessionView.swift in Sources */,
+				F0AE65A71197EA9B5DB72699 /* SharedStore.swift in Sources */,
+				97FEB187F22CBFBC81A62117 /* SupplementChecklist.swift in Sources */,
+				4ED6027F9B61889650EBCDB5 /* Theme.swift in Sources */,
+				77AFCAD2CB2E741EAC9A1BB8 /* TodayView.swift in Sources */,
+				9D1AF6055044ADFFC9BCB771 /* WarmupView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E4BC0CA0ED05EF482DC84022 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EF3AEE15B24B1F5F4FC31934 /* Models.swift in Sources */,
+				5F3D0BBADFE7B42D1E51E630 /* ProgramData.swift in Sources */,
+				C4B3BFEAE607B28641ADE7E9 /* Theme.swift in Sources */,
+				21F781FCAA506E9D9386E088 /* WatchApp.swift in Sources */,
+				A4E837B85BAD313CECB6B568 /* WatchHomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		63DF90EF792347F217ED38D9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 78F876089A170E3B4AFDCD8C /* NextLevelWidget */;
+			targetProxy = 623804847C42DBDC917450A2 /* PBXContainerItemProxy */;
+		};
+		75A7A9C14C28C543C25E0997 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F225A1C2749A6F0C3E0B939A /* NextLevelWatch */;
+			targetProxy = 21B7BEB25610B6B027B9781D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		100D7CF69921DB1B6C1F5E26 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Next Level";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.ramanbamba.nextlevel;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ramanbamba.nextlevel.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		13C8563E624CFC7396954371 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Next Level";
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.ramanbamba.nextlevel;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ramanbamba.nextlevel.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		199B827D452EF4BAD931ECDE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = NextLevel/NextLevel.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Next Level";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSAppleMusicUsageDescription = "Next Level shows your now-playing track and lets you control music without leaving the session.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Next Level reads your heart rate, energy and steps to show training effort.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Next Level saves your gym sessions as workouts in Apple Health.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ramanbamba.nextlevel;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		23A16E97F7EB8AC13DAF22AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		28207F618E199578D53CDD04 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		C1DD6CF753EBB9E3ECC349E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = NextLevel/NextLevel.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Next Level";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSAppleMusicUsageDescription = "Next Level shows your now-playing track and lets you control music without leaving the session.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Next Level reads your heart rate, energy and steps to show training effort.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Next Level saves your gym sessions as workouts in Apple Health.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ramanbamba.nextlevel;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C487CF2629CC33A013AE9F0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NextLevelWidget/NextLevelWidget.entitlements;
+				INFOPLIST_FILE = NextLevelWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Next Level Widget";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ramanbamba.nextlevel.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E76E1010B48EA9FE6863F146 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NextLevelWidget/NextLevelWidget.entitlements;
+				INFOPLIST_FILE = NextLevelWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Next Level Widget";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ramanbamba.nextlevel.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		04DA531CF7C5345E1B268329 /* Build configuration list for PBXProject "NextLevel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				28207F618E199578D53CDD04 /* Debug */,
+				23A16E97F7EB8AC13DAF22AD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		943EDFFC56BB86972F40C577 /* Build configuration list for PBXNativeTarget "NextLevelWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				100D7CF69921DB1B6C1F5E26 /* Debug */,
+				13C8563E624CFC7396954371 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DBE8F5FB6FFEC5552424D56F /* Build configuration list for PBXNativeTarget "NextLevel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1DD6CF753EBB9E3ECC349E7 /* Debug */,
+				199B827D452EF4BAD931ECDE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E92BB932A6FE8807C26A74AF /* Build configuration list for PBXNativeTarget "NextLevelWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C487CF2629CC33A013AE9F0B /* Debug */,
+				E76E1010B48EA9FE6863F146 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B99F8D745CF6336723327785 /* Project object */;
+}
